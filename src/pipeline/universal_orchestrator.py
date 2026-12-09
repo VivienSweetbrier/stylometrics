@@ -30,6 +30,7 @@ class OntologyEngineer:
         with open(filepath, 'r', encoding='utf-8', errors='ignore') as f:
             content = f.read(1000)
             if '<?xml' not in content and '<treebank' not in content:
+                raise ValueError("Invalid XML: Missing <?xml or <treebank declaration.")
         return {"format": "xml_treebank", "segments_count": "dynamic", "sample": content[:200]}
 
     # =========================================================================

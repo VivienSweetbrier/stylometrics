@@ -194,12 +194,17 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 """
 
 def generate_html_report(summary_data: dict, output_html_path: Path, input_source: str):
+    import html as _html
+
+    def _esc(val) -> str:
+        return _html.escape(str(val), quote=True)
+
     net_sum = summary_data.get("network_summary", {})
     top_hubs = net_sum.get("top_coordinator_hubs", [])
     cascades = summary_data.get("cascades", {})
 
     # Top Queen Bee
-    top_queen_bee = top_hubs[0]["agent"] if top_hubs else "N/A"
+    top_queen_bee = _esc(top_hubs[0]["agent"]) if top_hubs else "N/A"
 
     # Hubs Table
     hubs_rows = []
@@ -207,11 +212,11 @@ def generate_html_report(summary_data: dict, output_html_path: Path, input_sourc
         hubs_rows.append(f"""
         <tr>
             <td><strong>#{idx}</strong></td>
-            <td><span class="tag">{hub['agent']}</span></td>
-            <td>{hub['pagerank']:.6f}</td>
-            <td>{hub['in_citations']}</td>
-            <td>{hub['out_queries']}</td>
-            <td>{hub['total_edits']}</td>
+            <td><span class="tag">{_esc(hub['agent'])}</span></td>
+            <td>{float(hub['pagerank']):.6f}</td>
+            <td>{int(hub['in_citations'])}</td>
+            <td>{int(hub['out_queries'])}</td>
+            <td>{int(hub['total_edits'])}</td>
         </tr>
         """)
     hubs_table_html = "\n".join(hubs_rows)
@@ -225,20 +230,20 @@ def generate_html_report(summary_data: dict, output_html_path: Path, input_sourc
         for ev in cdata.get("timeline", [])[:10]:
             timeline_rows.append(f"""
             <div class="timeline-item">
-                <span style="color: #10b981; font-family: monospace;">+{ev['elapsed_minutes']} min</span> &bull; 
-                <strong>{ev['agent']}</strong> adopted on page <span class="tag">{ev['page']}</span>
-                <div style="font-size: 0.8rem; color: #6b7280;">{ev['timestamp']}</div>
+                <span style="color: #10b981; font-family: monospace;">+{_esc(ev['elapsed_minutes'])} min</span> &bull; 
+                <strong>{_esc(ev['agent'])}</strong> adopted on page <span class="tag">{_esc(ev['page'])}</span>
+                <div style="font-size: 0.8rem; color: #6b7280;">{_esc(ev['timestamp'])}</div>
             </div>
             """)
         timeline_html = "".join(timeline_rows)
 
         cascade_blocks.append(f"""
         <div style="background-color: #1a2234; border-radius: 6px; padding: 18px; margin-bottom: 20px;">
-            <h3 style="color: #34d399; margin-top: 0;">Target Token: <code>{cdata.get('pattern')}</code></h3>
+            <h3 style="color: #34d399; margin-top: 0;">Target Token: <code>{_esc(cdata.get('pattern'))}</code></h3>
             <div style="display: flex; gap: 30px; margin-bottom: 15px; font-size: 0.95rem;">
-                <div><strong>Origin Agent:</strong> <span class="tag">{cdata.get('origin_agent')}</span></div>
-                <div><strong>Adopters:</strong> {cdata.get('unique_adopter_agents')} agents</div>
-                <div><strong>Total Span:</strong> {cdata.get('total_time_span_hours')} hrs</div>
+                <div><strong>Origin Agent:</strong> <span class="tag">{_esc(cdata.get('origin_agent'))}</span></div>
+                <div><strong>Adopters:</strong> {_esc(cdata.get('unique_adopter_agents'))} agents</div>
+                <div><strong>Total Span:</strong> {_esc(cdata.get('total_time_span_hours'))} hrs</div>
             </div>
             <div style="margin-top: 10px;">
                 <h4 style="color: #9ca3af; font-size: 0.9rem; text-transform: uppercase;">Adoption Timeline (First 10 Events):</h4>
@@ -250,10 +255,10 @@ def generate_html_report(summary_data: dict, output_html_path: Path, input_sourc
 
     html_content = HTML_TEMPLATE.format(
         timestamp=datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        input_source=input_source,
-        total_agents=net_sum.get("node_count", 0),
-        directed_edges=net_sum.get("edge_count", 0),
-        network_density=f"{net_sum.get('density', 0.0):.6f}",
+        input_source=_esc(input_source),
+        total_agents=int(net_sum.get("node_count", 0)),
+        directed_edges=int(net_sum.get("edge_count", 0)),
+        network_density=f"{float(net_sum.get('density', 0.0)):.6f}",
         top_queen_bee=top_queen_bee,
         hubs_table_rows=hubs_table_html,
         cascades_html=cascades_html

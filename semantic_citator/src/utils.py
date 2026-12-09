@@ -1,5 +1,11 @@
 import asyncio
-from celery.result import AsyncResult
+from typing import Any
+
+try:
+    from celery.result import AsyncResult
+except ImportError:
+    AsyncResult = Any
+
 
 async def await_celery_task(async_result: AsyncResult, poll_interval: float = 0.1) -> dict:
     """

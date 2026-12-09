@@ -10,5 +10,6 @@ redis
 numpyro
 jax
 jaxlib
+numpy
 langchain-google-genai
 langchain-core

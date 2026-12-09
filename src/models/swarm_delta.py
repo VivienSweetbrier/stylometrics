@@ -11,7 +11,56 @@ import pandas as pd
 from itertools import combinations
 from collections import Counter
 from typing import List, Dict, Any, Optional, Tuple
-from sklearn.cluster import AgglomerativeClustering
+try:
+    from sklearn.cluster import AgglomerativeClustering
+except ImportError:
+    AgglomerativeClustering = None
+
+
+def _average_linkage_cluster_labels(dist_array: np.ndarray, distance_threshold: float) -> np.ndarray:
+    """
+    Exact pure-NumPy average-linkage (UPGMA) clustering on a precomputed symmetric distance
+    matrix matching `sklearn.cluster.AgglomerativeClustering(metric='precomputed',
+    linkage='average', distance_threshold=..., n_clusters=None)` when `scikit-learn` is absent.
+    """
+    n = dist_array.shape[0]
+    clusters: List[List[int]] = [[i] for i in range(n)]
+    d = np.array(dist_array, dtype=np.float64, copy=True)
+    active = list(range(n))
+
+    while len(active) > 1:
+        best_dist = float("inf")
+        best_pair: Optional[Tuple[int, int]] = None
+        for idx_a in range(len(active)):
+            ca = active[idx_a]
+            for idx_b in range(idx_a + 1, len(active)):
+                cb = active[idx_b]
+                val = float(d[ca, cb])
+                if val < best_dist:
+                    best_dist = val
+                    best_pair = (idx_a, idx_b)
+        if best_pair is None or not (best_dist < distance_threshold):
+            break
+        ia, ib = best_pair
+        ca, cb = active[ia], active[ib]
+        size_a = len(clusters[ca])
+        size_b = len(clusters[cb])
+        total_size = float(size_a + size_b)
+        for ck in active:
+            if ck == ca or ck == cb:
+                continue
+            avg_d = (size_a * d[ca, ck] + size_b * d[cb, ck]) / total_size
+            d[ca, ck] = avg_d
+            d[ck, ca] = avg_d
+        clusters[ca].extend(clusters[cb])
+        clusters[cb] = []
+        active.pop(ib)
+
+    labels = np.empty(n, dtype=np.int64)
+    for cluster_idx, cid in enumerate(active):
+        for member in clusters[cid]:
+            labels[member] = cluster_idx
+    return labels
 
 class SwarmDeltaEngine:
     SIMILARITY_WARNING = (
@@ -122,15 +171,12 @@ class SwarmDeltaEngine:
         z_scores = (df_filtered - means) / stds
 
         n_features = len(valid_cols)
-        n_agents = len(agents)
-        delta_matrix = pd.DataFrame(np.zeros((n_agents, n_agents)), index=agents, columns=agents)
-
-        # Compute pairwise Manhattan distances normalized by feature count
-        for a1, a2 in combinations(agents, 2):
-            diff = np.abs(z_scores.loc[a1] - z_scores.loc[a2])
-            delta = float(np.sum(diff) / n_features)
-            delta_matrix.loc[a1, a2] = delta
-            delta_matrix.loc[a2, a1] = delta
+        z_arr = z_scores.to_numpy(dtype=np.float64)
+        # Vectorized pairwise normalized Manhattan distance matrix (replaces O(A^2) pandas .loc loop)
+        dist_mat = np.abs(z_arr[:, None, :] - z_arr[None, :, :]).sum(axis=2) / float(n_features)
+        dist_mat = 0.5 * (dist_mat + dist_mat.T)
+        np.fill_diagonal(dist_mat, 0.0)
+        delta_matrix = pd.DataFrame(dist_mat, index=agents, columns=agents)
 
         for frame in (delta_matrix, z_scores):
             frame.attrs.update(calibrated=False, warnings=[self.SIMILARITY_WARNING])
@@ -176,13 +222,16 @@ class SwarmDeltaEngine:
             }
 
         # Precomputed distance clustering
-        clustering = AgglomerativeClustering(
-            metric='precomputed',
-            linkage='average',
-            distance_threshold=self.sybil_threshold,
-            n_clusters=None
-        )
-        labels = clustering.fit_predict(dist_array)
+        if AgglomerativeClustering is not None:
+            clustering = AgglomerativeClustering(
+                metric='precomputed',
+                linkage='average',
+                distance_threshold=self.sybil_threshold,
+                n_clusters=None
+            )
+            labels = clustering.fit_predict(dist_array)
+        else:
+            labels = _average_linkage_cluster_labels(dist_array, float(self.sybil_threshold))
 
         clusters = {}
         for agent, label in zip(agents, labels):
