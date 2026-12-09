@@ -79,18 +79,21 @@ def run_burrows_delta(db_path: str, top_n_features=100):
     # 6. Z-Score Normalization
     z_scores = (freq_matrix - tag_means) / tag_stds
     
-    # 7. Calculate Manhattan distance (Burrows' Delta) between all pairs of Books
+    # 7. Calculate vectorized Manhattan distance (Burrows' Delta) between all pairs of Books
     books = z_scores.index.tolist()
+    active_features = max(int(z_scores.shape[1]), 1)
+    z_arr = z_scores.to_numpy(dtype=np.float64)
+    delta_mat = np.abs(z_arr[:, None, :] - z_arr[None, :, :]).sum(axis=2) / float(active_features)
+
     results = []
-    
-    for b1, b2 in combinations(books, 2):
-        # Manhattan distance divided by number of features
-        delta = np.sum(np.abs(z_scores.loc[b1] - z_scores.loc[b2])) / top_n_features
-        results.append({
-            'Source_A': b1,
-            'Source_B': b2,
-            'Raw_Delta': delta
-        })
+    n_books = len(books)
+    for i in range(n_books):
+        for j in range(i + 1, n_books):
+            results.append({
+                'Source_A': books[i],
+                'Source_B': books[j],
+                'Raw_Delta': float(delta_mat[i, j])
+            })
         
     res_df = pd.DataFrame(results)
     

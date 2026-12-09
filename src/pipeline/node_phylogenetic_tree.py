@@ -9,7 +9,13 @@ import numpy as np
 from pathlib import Path
 from scipy.spatial.distance import pdist, squareform
 from scipy.cluster.hierarchy import linkage, dendrogram, to_tree
-import matplotlib.pyplot as plt
+
+try:
+    import matplotlib.pyplot as plt
+except ImportError:
+    plt = None
+
+from src.models.anisotropic_debias import debias_anisotropic_cone
 
 # Setup logging
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
@@ -141,7 +147,27 @@ def build_tree_dict(node, labels):
         ]
     }
 
-def run_phylogenetic_aggregation(data_dir: str):
+def compute_tradition_distance_matrix(
+    vectors,
+    *,
+    debias_cone: bool = True,
+    num_pcs: int = 2,
+):
+    """
+    Compute pairwise cosine distances over tradition centroids (e.g. 384-D MiniLM embeddings),
+    optionally applying Bridge 2 `debias_anisotropic_cone` (`AllButTheTopGramHook` compatible)
+    when at least 3 traditions are present.
+    """
+    X = np.vstack(vectors)
+    cone_stats = None
+    if debias_cone and X.shape[0] >= 3:
+        X, cone_stats = debias_anisotropic_cone(X, num_pcs=num_pcs)
+    dist_matrix = pdist(X, metric='cosine')
+    dist_matrix = np.clip(dist_matrix, 0, 2)
+    return dist_matrix, cone_stats
+
+
+def run_phylogenetic_aggregation(data_dir: str, debias_cone: bool = True, num_pcs: int = 2):
     logger.info("Starting Global Phylogenetic Aggregation...")
     
     traditions, vectors = extract_tradition_vectors(data_dir)
@@ -150,18 +176,20 @@ def run_phylogenetic_aggregation(data_dir: str):
         logger.error(f"Not enough traditions with valid vectors to build a tree (found {len(traditions)}). Need at least 2.")
         return
         
-    logger.info(f"Computing Distance Matrix for {len(traditions)} traditions...")
+    logger.info(f"Computing Distance Matrix for {len(traditions)} traditions (debias_cone={debias_cone})...")
     
-    X = np.vstack(vectors)
-    
-    # Compute Cosine distance
+    # Compute Cosine distance (with optional All-but-the-Top anisotropic cone debiasing)
     try:
-        # pdist returns condensed distance matrix
-        dist_matrix = pdist(X, metric='cosine')
-        
-        # Sanitize dist matrix
-        # Cosine distance can sometimes yield small negative numbers due to floating point inaccuracies
-        dist_matrix = np.clip(dist_matrix, 0, 2)
+        dist_matrix, cone_stats = compute_tradition_distance_matrix(
+            vectors, debias_cone=debias_cone, num_pcs=num_pcs
+        )
+        if cone_stats is not None:
+            logger.info(
+                "Anisotropic cone debiasing (%s): raw_mean_cos=%.4f -> debiased_mean_cos=%.4f",
+                cone_stats.get("backend"),
+                cone_stats.get("raw_mean_cosine", 0.0),
+                cone_stats.get("debiased_mean_cosine", 0.0),
+            )
         
         if not np.isfinite(dist_matrix).all():
             logger.error("Distance matrix contains NaNs or Infs. Cannot proceed.")
@@ -194,40 +222,44 @@ def run_phylogenetic_aggregation(data_dir: str):
         logger.error(f"Failed to export JSON tree: {e}")
         
     # 2. Render Dendrogram Image
-    try:
-        # Dynamically scale figure size based on number of leaves (texts)
-        # Base height is 8, plus 0.3 for each additional text to prevent overlap
-        fig_height = max(8, len(traditions) * 0.3)
-        fig_width = 12
-        
-        plt.figure(figsize=(fig_width, fig_height))
-        plt.title('Phylogenetic Cladogram of Textual Traditions (Semantic Motifs)')
-        plt.xlabel('Cosine Distance')
-        plt.ylabel('Tradition')
-        
-        # We plot horizontally so labels are easier to read
-        dendrogram(
-            Z,
-            labels=traditions,
-            orientation='left',
-            leaf_font_size=10,
-            color_threshold=0.7 * max(Z[:, 2]) # Default threshold coloring
-        )
-        
-        plt.tight_layout()
-        img_path = os.path.join(global_graph_dir, "phylogenetic_tree.png")
-        plt.savefig(img_path, dpi=300, bbox_inches='tight')
-        plt.close()
-        logger.info(f"Exported Dendrogram image to {img_path}")
-        
-    except Exception as e:
-        logger.error(f"Failed to render dendrogram image: {e}")
+    if plt is not None:
+        try:
+            # Dynamically scale figure size based on number of leaves (texts)
+            # Base height is 8, plus 0.3 for each additional text to prevent overlap
+            fig_height = max(8, len(traditions) * 0.3)
+            fig_width = 12
+            
+            plt.figure(figsize=(fig_width, fig_height))
+            plt.title('Phylogenetic Cladogram of Textual Traditions (Semantic Motifs)')
+            plt.xlabel('Cosine Distance')
+            plt.ylabel('Tradition')
+            
+            # We plot horizontally so labels are easier to read
+            dendrogram(
+                Z,
+                labels=traditions,
+                orientation='left',
+                leaf_font_size=10,
+                color_threshold=0.7 * max(Z[:, 2]) # Default threshold coloring
+            )
+            
+            plt.tight_layout()
+            img_path = os.path.join(global_graph_dir, "phylogenetic_tree.png")
+            plt.savefig(img_path, dpi=300, bbox_inches='tight')
+            plt.close()
+            logger.info(f"Exported Dendrogram image to {img_path}")
+            
+        except Exception as e:
+            logger.error(f"Failed to render dendrogram image: {e}")
         
     logger.info("Phylogenetic Aggregation Completed Successfully.")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Global Phylogenetic Tree Aggregator")
     parser.add_argument("--data_dir", type=str, required=True, help="Path to directory containing processed SQLite databases")
+    parser.add_argument("--debias-cone", dest="debias_cone", action="store_true", default=True, help="Apply 384-D All-but-the-Top anisotropic cone debiasing (default: on)")
+    parser.add_argument("--no-debias-cone", dest="debias_cone", action="store_false", help="Disable anisotropic cone debiasing")
+    parser.add_argument("--num-pcs", type=int, default=2, help="Number of top principal components to remove when debiasing")
     args = parser.parse_args()
     
-    run_phylogenetic_aggregation(args.data_dir)
+    run_phylogenetic_aggregation(args.data_dir, debias_cone=args.debias_cone, num_pcs=args.num_pcs)

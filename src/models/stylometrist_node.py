@@ -2,9 +2,34 @@ import sqlite3
 import pandas as pd
 import numpy as np
 from pathlib import Path
-from sklearn.decomposition import PCA
-from sklearn.metrics.pairwise import cosine_similarity
 from collections import Counter
+
+try:
+    from sklearn.decomposition import PCA
+    from sklearn.metrics.pairwise import cosine_similarity as _sklearn_cosine_similarity
+except ImportError:
+    PCA = None
+    _sklearn_cosine_similarity = None
+
+
+def _cosine_sim_pair(vec1: np.ndarray, vec2: np.ndarray) -> float:
+    if _sklearn_cosine_similarity is not None:
+        return float(_sklearn_cosine_similarity(vec1.reshape(1, -1), vec2.reshape(1, -1))[0][0])
+    a = np.asarray(vec1, dtype=np.float64).ravel()
+    b = np.asarray(vec2, dtype=np.float64).ravel()
+    denom = float(np.linalg.norm(a) * np.linalg.norm(b))
+    if denom <= 0.0:
+        return 0.0
+    return float(np.dot(a, b) / denom)
+
+
+def _pca_2d(z_scores: np.ndarray) -> np.ndarray:
+    if PCA is not None:
+        return PCA(n_components=2, random_state=42).fit_transform(z_scores)
+    centered = z_scores - np.mean(z_scores, axis=0, keepdims=True)
+    _, _, vt = np.linalg.svd(centered, full_matrices=False)
+    k = min(2, vt.shape[0])
+    return centered @ vt[:k].T
 
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 DB_PATH = BASE_DIR / "data" / "processed" / "synoptics.db"
@@ -79,28 +104,48 @@ def fetch_chunked_morphology(chunk_size=1000, db_path=None):
     current_chunk = []
     
     for df_chunk in pd.read_sql_query(query, conn, chunksize=50000):
-        for _, row in df_chunk.iterrows():
-            book = row['book']
-            tag = row['morph_tag']
-            
+        if df_chunk.empty:
+            continue
+        books_arr = df_chunk['book'].to_numpy()
+        tags_arr = df_chunk['morph_tag'].to_numpy()
+        # Vectorized book-boundary run detection replaces slow pandas `.iterrows()`
+        change_idx = np.flatnonzero(books_arr[1:] != books_arr[:-1]) + 1
+        starts = np.concatenate(([0], change_idx))
+        ends = np.concatenate((change_idx, [len(books_arr)]))
+
+        for s_idx, e_idx in zip(starts, ends):
+            book = books_arr[s_idx]
+            run_tags = tags_arr[s_idx:e_idx].tolist()
             if current_book is None:
                 current_book = book
-                
-            if book != current_book:
-                if len(current_chunk) >= (chunk_size * 0.8): 
+            elif book != current_book:
+                if len(current_chunk) >= (chunk_size * 0.8):
                     chunks.append(current_chunk)
                     labels.append(f"{current_book}_{len(chunks)}")
                     books.append(current_book)
                 current_book = book
                 current_chunk = []
-                
-            current_chunk.append(tag)
-            
-            if len(current_chunk) == chunk_size:
-                chunks.append(current_chunk)
+
+            pos = 0
+            run_len = len(run_tags)
+            if current_chunk:
+                need = chunk_size - len(current_chunk)
+                current_chunk.extend(run_tags[:need])
+                pos = min(need, run_len)
+                if len(current_chunk) == chunk_size:
+                    chunks.append(current_chunk)
+                    labels.append(f"{current_book}_{len(chunks)}")
+                    books.append(current_book)
+                    current_chunk = []
+
+            while pos + chunk_size <= run_len:
+                chunks.append(run_tags[pos : pos + chunk_size])
                 labels.append(f"{current_book}_{len(chunks)}")
                 books.append(current_book)
-                current_chunk = []
+                pos += chunk_size
+
+            if pos < run_len:
+                current_chunk = run_tags[pos:]
 
     if current_chunk and len(current_chunk) >= (chunk_size * 0.8):
         chunks.append(current_chunk)
@@ -151,8 +196,7 @@ def run_burrows_delta():
     z_scores = (freq_matrix - means) / stds
     
     print("  -> Applying Principal Component Analysis (PCA) to Z-scores...")
-    pca = PCA(n_components=2, random_state=42)
-    pca_coords = pca.fit_transform(z_scores)
+    pca_coords = _pca_2d(z_scores)
     
     unique_books = list(set(books))
     book_z_vectors = {}
@@ -163,9 +207,7 @@ def run_burrows_delta():
         
     def get_similarity(b1, b2):
         if b1 in book_z_vectors and b2 in book_z_vectors:
-            vec1 = book_z_vectors[b1].reshape(1, -1)
-            vec2 = book_z_vectors[b2].reshape(1, -1)
-            sim = cosine_similarity(vec1, vec2)[0][0]
+            sim = _cosine_sim_pair(book_z_vectors[b1], book_z_vectors[b2])
             return ((sim + 1) / 2) * 100
         return None
 
@@ -226,11 +268,10 @@ def compare_books(baseline, targets, chunk_size=1000, db_path=None):
     if baseline not in book_z_vectors:
         return results
         
-    vec_base = book_z_vectors[baseline].reshape(1, -1)
+    vec_base = book_z_vectors[baseline]
     for t in targets:
         if t in book_z_vectors:
-            vec_t = book_z_vectors[t].reshape(1, -1)
-            sim = cosine_similarity(vec_base, vec_t)[0][0]
+            sim = _cosine_sim_pair(vec_base, book_z_vectors[t])
             results[t] = ((sim + 1) / 2) * 100
     return results
 

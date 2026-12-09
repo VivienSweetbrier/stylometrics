@@ -8,10 +8,22 @@ if (length(args) == 0) {
 
 payload <- fromJSON(args[1])
 
+validate_dag_ident <- function(vals, field_name) {
+  if (length(vals) == 0) return(invisible(TRUE))
+  ok <- grepl("^[A-Za-z][A-Za-z0-9_]{0,63}$", vals)
+  if (!all(ok)) {
+    bad <- vals[!ok][1]
+    stop(paste0("Rejected unsafe dagitty ", field_name, " identifier: ", bad))
+  }
+  invisible(TRUE)
+}
+
 triples_to_dagitty_str <- function(triples_df) {
   if (is.null(triples_df) || nrow(triples_df) == 0) {
     return("dag {}")
   }
+  validate_dag_ident(as.character(triples_df$subject), "subject")
+  validate_dag_ident(as.character(triples_df$object), "object")
   edges <- paste(triples_df$subject, "->", triples_df$object)
   dag_str <- paste0("dag {\n", paste(edges, collapse = "\n"), "\n}")
   return(dag_str)

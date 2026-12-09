@@ -39,8 +39,9 @@ def test_job_queue_concurrency():
         job_queue.DB_PATH.unlink()
     job_queue.init_db()
     
-    # Queue exactly 1 job
-    job_queue.queue_job("test_module", "test_path", "text")
+    # Queue and approve exactly 1 job
+    job_id = job_queue.queue_job("test_module", "test_path", "text")
+    job_queue.approve_job(job_id)
     
     results = []
     

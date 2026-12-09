@@ -1,3 +1,4 @@
+import os
 import streamlit as st
 import pandas as pd
 from pathlib import Path
@@ -9,6 +10,7 @@ import time
 BASE_DIR = Path(__file__).resolve().parent
 sys.path.append(str(BASE_DIR))
 
+from src.pipeline.admin_auth import verify_admin_password
 from src.pipeline.job_queue import queue_job, get_job_status, upload_to_s3
 from src.models.stegoprobe_engine import StegoProbeEngine
 from src.models.swarm_delta import SwarmDeltaEngine
@@ -46,9 +48,15 @@ st.markdown("""
 
 if not st.session_state.get('authenticated', False):
     st.title("🔒 Authentication Required")
+    if not os.environ.get("SYNOPTICS_ADMIN_PASSWORD"):
+        st.error(
+            "Server misconfiguration: SYNOPTICS_ADMIN_PASSWORD environment variable is not set. "
+            "Authentication is disabled (fail-closed)."
+        )
+        st.stop()
     password = st.text_input("Enter Master Password", type="password")
     if st.button("Login"):
-        if password == "ThreatAdmin2026":
+        if verify_admin_password(password):
             st.session_state['authenticated'] = True
             st.rerun()
         else:

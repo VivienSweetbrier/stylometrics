@@ -7,7 +7,12 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 sys.path.append(str(BASE_DIR))
 
-from src.pipeline.job_queue import fetch_pending_job, complete_job, fail_job
+from src.pipeline.job_queue import (
+    complete_job,
+    fail_job,
+    fetch_pending_job,
+    resolve_upload_path,
+)
 from src.data_loader.bulk_ingestor import BulkIngestor
 from src.pipeline.threat_clustering import ThreatClusteringEngine
 from src.agents.cyber_intelligence import CyberIntelligenceCore
@@ -43,7 +48,7 @@ def run_worker():
                 os.close(fd)
                 
                 try:
-                    upload_path = BASE_DIR / "threat_uploads" / s3_key
+                    upload_path = resolve_upload_path(s3_key)
                     shutil.copy2(upload_path, temp_path)
                     
                     if module == "1. Ransomware Group Attribution (Splinter Tracking)":

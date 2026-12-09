@@ -1,6 +1,10 @@
 import os
 from contextlib import asynccontextmanager
-from psycopg_pool import AsyncConnectionPool
+
+try:
+    from psycopg_pool import AsyncConnectionPool
+except ImportError:
+    AsyncConnectionPool = None
 
 POSTGRES_URI = os.getenv(
     "DATABASE_URL", 
@@ -9,6 +13,8 @@ POSTGRES_URI = os.getenv(
 
 @asynccontextmanager
 async def get_postgres_pool():
+    if AsyncConnectionPool is None:
+        raise RuntimeError("psycopg_pool is required to open a Postgres connection pool.")
     async with AsyncConnectionPool(
         conninfo=POSTGRES_URI,
         max_size=20,

@@ -1,23 +1,55 @@
-import spacy
 import networkx as nx
 import numpy as np
 from collections import Counter, defaultdict
 import math
 import sys
 import hashlib
-from sklearn.metrics.pairwise import cosine_similarity
 
 try:
-    nlp = spacy.load("en_core_web_sm")
-except OSError:
-    print("Please install spacy model: python -m spacy download en_core_web_sm")
-    sys.exit(1)
+    import spacy
+except ImportError:
+    spacy = None
+
+try:
+    from sklearn.metrics.pairwise import cosine_similarity as _sklearn_cosine_similarity
+except ImportError:
+    _sklearn_cosine_similarity = None
+
+nlp = None
+
+
+def _get_nlp():
+    global nlp
+    if nlp is not None:
+        return nlp
+    if spacy is None:
+        raise RuntimeError("spacy is required to build a UnifiedDocumentGraph from raw text.")
+    try:
+        nlp = spacy.load("en_core_web_sm")
+    except OSError as exc:
+        raise RuntimeError(
+            "Please install spacy model: python -m spacy download en_core_web_sm"
+        ) from exc
+    return nlp
+
+
+def _cosine_sim_1d(vec_a: np.ndarray, vec_b: np.ndarray) -> float:
+    if _sklearn_cosine_similarity is not None:
+        return float(_sklearn_cosine_similarity(vec_a.reshape(1, -1), vec_b.reshape(1, -1))[0][0])
+    a = np.asarray(vec_a, dtype=np.float64).ravel()
+    b = np.asarray(vec_b, dtype=np.float64).ravel()
+    denom = float(np.linalg.norm(a) * np.linalg.norm(b))
+    if denom <= 0.0:
+        return 0.0
+    return float(np.dot(a, b) / denom)
+
 
 class UnifiedDocumentGraph:
     def __init__(self):
         # Directed graph to hold both sequential and syntactic edges
         self.graph = nx.DiGraph()
         self.document_hash = None
+        self._sentence_nodes = defaultdict(list)
         
     def build_graph(self, text: str):
         """
@@ -41,10 +73,12 @@ class UnifiedDocumentGraph:
         global_token_idx = 0
         
         # Disable unused pipes to prevent memory bloat
+        nlp_model = _get_nlp()
         disabled_pipes = ["ner", "entity_linker", "entity_ruler", "textcat", "lemmatizer"]
-        active_pipes = [p for p in nlp.pipe_names if p not in disabled_pipes]
+        active_pipes = [p for p in nlp_model.pipe_names if p not in disabled_pipes]
         
-        for doc in nlp.pipe(chunks, disable=[p for p in nlp.pipe_names if p not in active_pipes]):
+        self._sentence_nodes.clear()
+        for doc in nlp_model.pipe(chunks, disable=[p for p in nlp_model.pipe_names if p not in active_pipes]):
             for sent in doc.sents:
                 sent_nodes = []
                 token_to_node = {}
@@ -66,6 +100,7 @@ class UnifiedDocumentGraph:
                         dep=token.dep_,
                         sentence=global_sent_idx
                     )
+                    self._sentence_nodes[global_sent_idx].append(current_node_id)
                     global_token_idx += 1
                     
                 for token in sent:
@@ -103,14 +138,22 @@ class UnifiedDocumentGraph:
                     motifs[motif] += 1
             return motifs
 
-        # Targeted scan using successors to avoid O(E) full iteration
-        nodes_in_range = {n for n, d in self.graph.nodes(data=True) if d.get('sentence') in sentence_range}
+        # Targeted scan using sentence node index (or O(N) fallback when graph was built manually)
+        range_set = set(sentence_range)
+        nodes_view = self.graph.nodes
+        if self._sentence_nodes and len(self.graph) == sum(len(v) for v in self._sentence_nodes.values()):
+            nodes_in_range = [
+                n for s in range_set for n in self._sentence_nodes.get(s, ())
+            ]
+        else:
+            nodes_in_range = [
+                n for n, d in self.graph.nodes(data=True) if d.get('sentence') in range_set
+            ]
         for u in nodes_in_range:
-            for v in self.graph.successors(u):
-                data = self.graph.get_edge_data(u, v)
+            pos_u = nodes_view[u].get('pos', 'UNKNOWN')
+            for v, data in self.graph[u].items():
                 if data and data.get('edge_type') == 'syntactic_dependency':
-                    pos_u = self.graph.nodes[u].get('pos', 'UNKNOWN')
-                    pos_v = self.graph.nodes[v].get('pos', 'UNKNOWN')
+                    pos_v = nodes_view[v].get('pos', 'UNKNOWN')
                     relation = data.get('relation', 'UNKNOWN')
                     motif = f"{pos_u} --[{relation}]--> {pos_v}"
                     motifs[motif] += 1
@@ -158,27 +201,49 @@ class UnifiedDocumentGraph:
         if not current_vec.any():
             return 100.0
             
-        sim = cosine_similarity(baseline_vec, current_vec)[0][0]
+        sim = _cosine_sim_1d(baseline_vec, current_vec)
         distance = max(0.0, (1.0 - sim) * 100)
         return distance
 
     def scan_for_structural_anomalies(self, chunk_size=3):
         """
-        Scans the document graph in chunks of sentences.
-        Compares the motif fingerprint of the chunk against the global graph.
+        Scans the document graph in chunks of sentences in O(E) time.
+        Compares the motif fingerprint of each chunk against the global graph.
         """
-        # Global Fingerprint
-        global_motifs = self.extract_structural_motifs()
+        nodes_view = self.graph.nodes
+        sent_motifs = defaultdict(Counter)
+        global_motifs = Counter()
+
+        # Single O(E) adjacency pass grouping syntactic dependency motifs by source sentence
+        for u, v, data in self.graph.edges(data=True):
+            if data.get('edge_type') == 'syntactic_dependency':
+                u_data = nodes_view[u]
+                pos_u = u_data.get('pos', 'UNKNOWN')
+                pos_v = nodes_view[v].get('pos', 'UNKNOWN')
+                relation = data.get('relation', 'UNKNOWN')
+                motif = f"{pos_u} --[{relation}]--> {pos_v}"
+                global_motifs[motif] += 1
+                s = u_data.get('sentence')
+                if s is not None:
+                    sent_motifs[s][motif] += 1
+
         total_global = sum(global_motifs.values())
         if total_global == 0:
             return []
             
         # Top 20 motifs define the "Structural DNA"
         top_motifs = [m for m, c in global_motifs.most_common(20)]
-        global_vec = np.array([global_motifs[m] / total_global for m in top_motifs]).reshape(1, -1)
+        global_vec = np.array([global_motifs[m] / total_global for m in top_motifs], dtype=np.float64)
         
-        # Get total number of sentences
-        sentences = set(nx.get_node_attributes(self.graph, 'sentence').values())
+        # Precompute sentence-level text in a single O(N) pass
+        sent_texts = defaultdict(list)
+        sentences = set()
+        for n, d in self.graph.nodes(data=True):
+            s = d.get('sentence')
+            if s is not None:
+                sentences.add(s)
+                sent_texts[s].append((n, d.get('text', '')))
+                
         max_sent = max(sentences) if sentences else 0
         
         # Fix: Dynamic chunk sizing for very short documents
@@ -189,19 +254,10 @@ class UnifiedDocumentGraph:
         anomalies = []
         raw_distances = []
         
-        # Precompute sentence-level text and motifs
-        sent_texts = defaultdict(list)
-        for n, d in self.graph.nodes(data=True):
-            s = d.get('sentence')
-            if s is not None:
-                sent_texts[s].append((n, d.get('text', '')))
-                
         for s in sent_texts:
-            # Sort tokens to reconstruct text based on N-index
-            sent_texts[s].sort(key=lambda x: int(x[0][1:]))
+            # Sort tokens to reconstruct text based on N-index (fallback to string key if custom ID)
+            sent_texts[s].sort(key=lambda x: int(x[0][1:]) if isinstance(x[0], str) and x[0].startswith("N") and x[0][1:].isdigit() else str(x[0]))
             sent_texts[s] = " ".join(text for _, text in sent_texts[s])
-            
-        sent_motifs = {s: self.extract_structural_motifs(sentence_range=[s]) for s in sentences}
         
         # Sliding Window over the Graph (by Sentence Chunks)
         for i in range(0, max_sent + 1 - actual_chunk_size + 1):
@@ -216,12 +272,12 @@ class UnifiedDocumentGraph:
             if total_chunk == 0:
                 continue
                 
-            chunk_vec = np.array([chunk_motifs.get(m, 0) / total_chunk for m in top_motifs]).reshape(1, -1)
+            chunk_vec = np.array([chunk_motifs.get(m, 0) / total_chunk for m in top_motifs], dtype=np.float64)
             
             if not chunk_vec.any():
                 distance = 100.0
             else:
-                sim = cosine_similarity(global_vec, chunk_vec)[0][0]
+                sim = _cosine_sim_1d(global_vec, chunk_vec)
                 distance = max(0.0, (1.0 - sim) * 100)
             
             # Extract text for context
