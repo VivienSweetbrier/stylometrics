@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (c) 2026 Christopher Vivian Duguay (A Technique)
+# Commercial license available: see COMMERCIAL_LICENSE.md
+
 """
 SwarmDelta: heuristic stylometric distances and similarity clusters for traces.
 Function words, punctuation, and formatting can suggest resemblance, not establish

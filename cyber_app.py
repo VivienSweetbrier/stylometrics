@@ -1,3 +1,9 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (c) 2026 Christopher Vivian Duguay (A Technique)
+# Commercial license available: see COMMERCIAL_LICENSE.md
+
+import hmac
+import os
 import streamlit as st
 import pandas as pd
 from pathlib import Path
@@ -46,9 +52,16 @@ st.markdown("""
 
 if not st.session_state.get('authenticated', False):
     st.title("🔒 Authentication Required")
+    expected_password = os.environ.get("SYNOPTICS_ADMIN_PASSWORD", "")
+    if not expected_password:
+        st.info(
+            "Set the `SYNOPTICS_ADMIN_PASSWORD` environment variable before launching "
+            "ThreatVector to enable operator login."
+        )
+        st.stop()
     password = st.text_input("Enter Master Password", type="password")
     if st.button("Login"):
-        if password == "ThreatAdmin2026":
+        if password and hmac.compare_digest(password, expected_password):
             st.session_state['authenticated'] = True
             st.rerun()
         else:

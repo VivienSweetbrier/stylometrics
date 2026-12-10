@@ -1,0 +1,2363 @@
+=== PAGE 1 ===
+DLS : MJC : AF
+4801530178
+Page 1 of 36
+Draft: 06/02/2026  06:40 PM
+SPONSOR:  
+HOUSE OF REPRESENTATIVES
+153rd GENERAL ASSEMBLY
+HOUSE BILL
+AN ACT TO AMEND TITLE 6 OF THE DELAWARE CODE RELATING TO ARTIFICIAL INTELLIGENCE 
+COMPANIES BY ESTABLISHING THE ARTIFICIAL INTELLIGENCE REGULATORY SANDBOX PROGRAM 
+AND THE ARTIFICIAL INTELLIGENCE COMPANY ACT.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE (Three-fifths of all members 
+elected to each house thereof concurring therein):
+1
+Section 1. Amend Title 6 of the Delaware Code by making deletions as shown by strike through and insertions as 
+2
+shown by underline as follows:
+3
+Subtitle V. Artificial Intelligence.
+4
+Section 2. Amend Subtitle V, Title 6 of the Delaware Code by making deletions as shown by strike through and 
+5
+insertions as shown by underline as follows:
+6
+Chapter 80. Artificial Intelligence Regulatory Sandbox Program.
+7
+§ 8001. Definitions.
+8
+For purposes of this chapter:
+9
+(1) “Adequately capitalized” means as defined under § 81-102 of this title.
+10
+(2) “Artificial intelligence” or “AI” means a machine-based system that does all of the following:
+11
+a. For a given set of human-defined objectives, make predictions, recommendations, or decisions 
+12
+influencing real or virtual environments.
+13
+b. Uses machine-based and human-based inputs to do all of the following:
+14
+1. Perceive real and virtual environments.
+15
+2. Abstract perceptions of real and virtual environments into models through analysis in an 
+16
+automated manner.
+17
+3. Use model inference to formulate options for information or action.
+18
+(3) “AI agent” means as defined under § 81-102 of this title. 
+19
+(4) “AIC” means as defined under § 81-102 of this title.
+20
+(5) “Applicable agency” means a department or agency of this State established by law to regulate certain 
+21
+types of business activity in this State and entities engaged in those types of business activity, which may be affected 
+22
+by the decision to admit an eligible sandbox applicant into the regulatory sandbox.
+
+
+=== PAGE 2 ===
+DLS : MJC : AF
+4801530178
+Page 2 of 36
+Draft: 06/02/2026  06:40 PM
+23
+(6) “Counterparty” means an entity that enters into transactions with a sandbox-authorized AIC that is being 
+24
+tested by a sandbox participant. 
+25
+(7) “Eligible sandbox applicant” means an entity that meets the requirements under § 8005(b) of this title.
+26
+(8)a. “Entity” means a corporation, business trust, statutory trust, estate, trust, partnership, limited liability 
+27
+company, association, joint venture, government or governmental subdivision, agency, or instrumentality, or any other 
+28
+legal or commercial entity. 
+29
+b. “Entity” includes a protected, registered, or other series, however denominated, of a legal or 
+30
+commercial entity under paragraph (8)a. of this section if the series is established under law that limits, or limits if 
+31
+conditions specified under law are satisfied, the ability of a creditor of the legal or commercial entity under 
+32
+paragraph (8)a. of this section or of any other series of the legal or commercial entity under paragraph (8)a. of this 
+33
+section to satisfy a claim from assets of the series.
+34
+c. “Entity” does not include an individual. 
+35
+(9) “Innovation” means the use of an AI agent to conduct business, in a novel manner to provide a benefit or 
+36
+otherwise to a counterparty or the public at large.
+37
+(10)a. “Record” means information that meets any of the following: 
+38
+1. Is inscribed on a tangible medium.
+39
+2. Is stored in an electronic or other medium and retrievable in perceivable form.
+40
+b. “Record” includes all information and data that an AI agent receives as input or creates as output.
+41
+(11) “Regulatory sandbox” means the program established under this chapter.
+42
+(12) “Regulatory sandbox period” means the length of time the sandbox participant is authorized to participate 
+43
+in the regulatory sandbox under § 8007(a)(2) of this title.
+44
+(13) “Sandbox Administrator” means the Secretary of State or the Secretary’s designee.
+45
+(14) “Sandbox-authorized AIC” means the AIC approved to be created by a sandbox participant under this 
+46
+chapter.
+47
+(15) “Sandbox Committee” means the committee established under § 8002 of this title to oversee the 
+48
+regulatory sandbox.
+49
+(16) “Sandbox participant” means an eligible sandbox applicant whose application to participate in the 
+50
+regulatory sandbox is approved under this chapter and that serve as the sole member of the sandbox-authorized AIC. 
+51
+(17) “Test” means to provide an innovation as permitted under this chapter.
+52
+§ 8002. Sandbox Committee establishment; governance; duties.
+
+
+=== PAGE 3 ===
+DLS : MJC : AF
+4801530178
+Page 3 of 36
+Draft: 06/02/2026  06:40 PM
+53
+(a) The Sandbox Committee is established, which consists of all of the following:
+54
+(1) The following members, or a designee appointed by a member serving by virtue of position, who are 
+55
+voting members of the Sandbox Committee:
+56
+a. The Secretary of State.
+57
+b. The Attorney General.
+58
+c. The Chief Justice of the Supreme Court.
+59
+d. The Chair of the AI Commission.
+60
+e. Two individuals who are licensed to practice law in this State, appointed by the Governor.
+61
+f. Two individuals with experience in developing or implementing AI, appointed by the Governor.
+62
+g. Two individuals, appointed by the Secretary of State.
+63
+(2) The following members, who are non-voting members of the Sandbox Committee:
+64
+a. A member of the House of Representatives from the majority caucus, appointed by the Speaker of the 
+65
+House of Representatives.
+66
+b. A member of the House of Representatives from the minority caucus, appointed by the Speaker of the 
+67
+House of Representatives.
+68
+c. A member of the Senate from the majority caucus, appointed by the President Pro Tempore of the 
+69
+Senate.
+70
+d. A member of the Senate from the minority caucus, appointed by the President Pro Tempore of the 
+71
+Senate.
+72
+(b) The Secretary of State is the Chair of the Sandbox Committee.
+73
+(c) The members appointed by the Governor or the Secretary of State serve at the pleasure of the Governor or 
+74
+Secretary of State, as applicable.
+75
+(d) A member serving by virtue of position who is granted the ability to designate another individual to attend a 
+76
+Sandbox Committee meeting on behalf of the member must provide the designation in writing to the Chair. An individual 
+77
+attending a meeting on behalf of a member serving by virtue of position has the same duties and rights as the member 
+78
+serving by virtue of position.
+79
+(e) A quorum of the Sandbox Committee is a majority of the voting members of the Sandbox Committee under 
+80
+paragraph (a)(1) of this section. 
+81
+(f) Official action by the Sandbox Committee requires the approval of a majority of the voting members of the 
+82
+Sandbox Committee under paragraph (a)(1) of this section. 
+
+
+=== PAGE 4 ===
+DLS : MJC : AF
+4801530178
+Page 4 of 36
+Draft: 06/02/2026  06:40 PM
+83
+(g) The Sandbox Committee shall do all of the following:
+84
+(1) In consultation with each applicable agency, approve applicants for the regulatory sandbox and oversee 
+85
+and enforce the regulatory sandbox.
+86
+(2) Make recommendations to the General Assembly related to necessary updates to terms or definitions of 
+87
+terms in the law of this State related to artificial intelligence to ensure the terms and definitions of terms remain 
+88
+consistent with federal law and within the law of this State.
+89
+(3) Take any other action required under this chapter.
+90
+(h)(1) Except as provided under paragraph (h)(2) of this section, a member of the Sandbox Committee, or 
+91
+individual attending a meeting of the Sandbox Committee as a designee of a member, shall maintain the confidentiality of a 
+92
+record provided to or obtained by the Sandbox Committee under this chapter. 
+93
+(2) An individual attending a meeting of the Sandbox Committee as a designee of a member may share a 
+94
+record or the contents of a record with the member who designated the individual. 
+95
+§ 8003. Regulatory sandbox establishment and purpose; duration; effect of participation in regulatory sandbox.
+96
+(a) The regulatory sandbox is established to enable an eligible sandbox applicant to obtain limited access to the 
+97
+market in this State to test innovations that use an AI agent through an AIC.
+98
+(b) The regulatory sandbox exists until [the date 30 months following the date of implementation of Section 2 of 
+99
+this Act under Section 4 of this Act].
+100
+(c) Except as provided under subsection (d) of this section, an eligible sandbox applicant’s participation in the 
+101
+regulatory sandbox exempts the eligible sandbox applicant from Code provisions, regulations, or licensing requirements, as 
+102
+authorized by the Sandbox Committee under § 8006(g) of this title.
+103
+(d) All of the following apply to an eligible sandbox applicant authorized to participate in the regulatory sandbox:
+104
+(1) The eligible sandbox applicant is not immune from civil damages for acts or omissions under this chapter.
+105
+(2) The eligible sandbox applicant is subject to all criminal and consumer protection laws of this State.
+106
+(3) The eligible sandbox applicant is subject to liability arising under Chapter 81 of this title.
+107
+§ 8004. Sandbox Committee rulemaking authority; application of the Administrative Procedures Act.
+108
+(a)(1) The Sandbox Committee may adopt rules to implement, administer, and enforce the regulatory sandbox.
+109
+(2) The Sandbox Administrator may adopt emergency rules to implement, administer, and enforce the 
+110
+regulatory sandbox. Unless adopted by the Sandbox Committee, an emergency rule adopted by the Sandbox 
+111
+Administrator is effective for 60 days.
+
+
+=== PAGE 5 ===
+DLS : MJC : AF
+4801530178
+Page 5 of 36
+Draft: 06/02/2026  06:40 PM
+112
+(b) A rule adopted under this section is not a regulation, as defined under § 10102 of Title 29, and is not subject to 
+113
+the procedural requirements of, or judicial review under, the Administrative Procedures Act, Chapter 101 of Title 29.
+114
+(c) A decision by the Sandbox Administrator or Sandbox Committee related to the implementation, administration, 
+115
+or enforcement of the regulatory sandbox is not a case decision, as defined under § 10102 of Title 29, and is not subject to 
+116
+the procedural requirements of, or judicial review under, the Administrative Procedures Act, Chapter 101 of Title 29. 
+117
+§ 8005. Regulatory sandbox application requirements; application fee.
+118
+(a) Beginning on [the date of implementation of Section 2 of this Act under Section 4 of this Act] and until the 
+119
+date established by the Sandbox Committee by rule, an eligible sandbox applicant may apply to the Sandbox Committee to 
+120
+participate in the regulatory sandbox to test an innovation.
+121
+(b) An eligible sandbox applicant is eligible to apply to participate in the regulatory sandbox if the eligible 
+122
+sandbox applicant meets all of the following:
+123
+(1) Is an entity organized under the laws of this State.
+124
+(2) Is otherwise qualified to be a member of an artificially intelligent company under Chapter 81 of this title.
+125
+(3) Any other requirement established by the Sandbox Administrator or Sandbox Committee.
+126
+(c) The Sandbox Committee shall adopt and make publicly available a form for an eligible sandbox applicant to 
+127
+use to apply to participate in the regulatory sandbox. The form must, at a minimum, include a request for all of the 
+128
+following information:
+129
+(1) Relevant personal and contact information for the eligible sandbox applicant, including the point of 
+130
+contact required under paragraph (c)(2) of this section. The personal and contact information must include full legal 
+131
+names, business addresses, telephone numbers, email addresses, website addresses, and any other information the 
+132
+Sandbox Committee deems necessary.
+133
+(2) The individual who is to serve as the point of contact between the eligible sandbox applicant and the 
+134
+Sandbox Committee or Sandbox Administrator.
+135
+(3) Disclosure of all criminal convictions, civil judgments, administrative investigations, sanctions, 
+136
+enforcement actions, or regulatory proceedings in this State or another jurisdiction concerning the eligible sandbox 
+137
+applicant and the eligible sandbox applicant’s key personnel, including the point of contact required under paragraph 
+138
+(c)(2) of this section.
+139
+(4) A description of the innovation desired to be tested, including statements regarding all of the following:
+140
+a. How the innovation would benefit the public.
+141
+b. How the innovation is or would be subject to regulation in the absence of the regulatory sandbox.
+
+
+=== PAGE 6 ===
+DLS : MJC : AF
+4801530178
+Page 6 of 36
+Draft: 06/02/2026  06:40 PM
+142
+c. What risks the innovation will present to the public or to a person that is not a counterparty. 
+143
+d. What risks will confront a counterparty while the counterparty uses the innovation or interacts with the 
+144
+sandbox-authorized AIC.
+145
+e. How the eligible sandbox applicant’s participation in the regulatory sandbox would enable a successful 
+146
+test of the innovation.
+147
+f. How the eligible sandbox applicant will ensure the data security of a counterparty’s or third party’s data 
+148
+that may come into the control of the eligible sandbox applicant or the sandbox-authorized AIC.
+149
+(5) A description of the proposed testing plan, including estimated time periods for market entry, market exit, 
+150
+and the pursuit of necessary licensure or authorization.
+151
+(6) A plan for how the eligible sandbox applicant will wind down the test under all of the following 
+152
+circumstances: 
+153
+a. Following the eligible sandbox applicant’s ending of participation in the regulatory sandbox at the 
+154
+conclusion of the regulatory sandbox period, including continuation or transition of the eligible sandbox 
+155
+applicant’s ongoing obligation to a counterparty.
+156
+b. Following the eligible sandbox applicant’s voluntary ending participation in the regulatory sandbox 
+157
+before the conclusion of the regulatory sandbox period, including how commercial relationships will be wound 
+158
+down or terminated.
+159
+c. Following the Sandbox Administrator’s or Sandbox Committee’s suspension or revocation of the 
+160
+eligible sandbox applicant’s participation in the regulatory sandbox before the conclusion of the eligible sandbox 
+161
+applicant’s regulatory sandbox period, including all of the following:
+162
+1. A description of the emergency measures available to the eligible sandbox applicant to promptly 
+163
+cease any unauthorized activity by the AI agent.
+164
+2. How the eligible sandbox applicant will fulfill or transfer the eligible sandbox applicant’s 
+165
+obligation to a counterparty.
+166
+(7) A description of any commercial obligations the eligible sandbox applicant anticipates would exist beyond 
+167
+the regulatory sandbox period and the eligible sandbox applicant’s plan for continuing to fulfill the commercial 
+168
+obligation in the absence of the eligible sandbox applicant’s participation in the regulatory sandbox.
+169
+(8) A list of each Code provision, regulation, or licensing requirement the eligible sandbox applicant is 
+170
+seeking to be exempted from while participating in the regulatory sandbox.
+
+
+=== PAGE 7 ===
+DLS : MJC : AF
+4801530178
+Page 7 of 36
+Draft: 06/02/2026  06:40 PM
+171
+(9) Proof that the eligible sandbox applicant is adequately capitalized and that the AIC, if authorized by the 
+172
+Sandbox Committee, will be adequately capitalized.
+173
+(10) A sworn acknowledgement from the eligible sandbox applicant as to all of the following:
+174
+a. That, if approved for participation in the regulatory sandbox, all of the following apply:
+175
+1. The eligible sandbox applicant is deemed to have consented, and does consent, to personal 
+176
+jurisdiction in this State for all purposes related to the regulatory sandbox, including for the purpose of  a 
+177
+dispute arising out of or in connection with a transaction of the sandbox-authorized AIC involving an 
+178
+innovation that is authorized under this chapter, and is deemed to have agreed, and does agree, that the Court 
+179
+of Chancery is the exclusive forum for the resolution of  the dispute.
+180
+2. The eligible sandbox applicant is required to form an AIC under Chapter 81 of this title and that 
+181
+the eligible sandbox applicant will serve as the member of the AIC.
+182
+b. That the eligible sandbox applicant must make all records relevant to the eligible sandbox applicant’s 
+183
+participation in the regulatory sandbox available for audit by the Sandbox Administrator on request.
+184
+c. That the eligible sandbox applicant must promptly notify the Sandbox Administrator of an adverse 
+185
+event, as provided by rules adopted by the Sandbox Committee.
+186
+d. That the eligible sandbox applicant must provide periodic reports to the Sandbox Administrator 
+187
+regarding the eligible sandbox applicant’s participation in the regulatory sandbox.
+188
+e. That the eligible sandbox applicant must comply with all laws not specifically exempted by the 
+189
+Sandbox Committee under § 8006(g) of this title.
+190
+f. That the eligible sandbox applicant has the technical and operational ability to terminate the eligible 
+191
+sandbox applicant’s AI agent at the end of the eligible sandbox applicant’s regulatory sandbox period or sooner if 
+192
+the Sandbox Administrator or Sandbox Committee suspends or revokes the eligible sandbox applicant’s 
+193
+participation in the regulatory sandbox.
+194
+(d)(1) The Sandbox Committee shall establish a fee for an application to participate in the regulatory sandbox.
+195
+(2) A fee established under this subsection must approximate and reasonably reflect the costs necessary to 
+196
+defray the Sandbox Committee’s and Sandbox Administrator’s expenses in implementing, administering, and 
+197
+enforcing the regulatory sandbox.
+198
+(3) The Sandbox Administrator shall deposit all moneys collected from fees established under this subsection 
+199
+into the Secretary of State’s Transfer Account.
+
+
+=== PAGE 8 ===
+DLS : MJC : AF
+4801530178
+Page 8 of 36
+Draft: 06/02/2026  06:40 PM
+200
+(e) An eligible sandbox applicant applying to participate in the regulatory sandbox shall submit all of the 
+201
+following:
+202
+(1) The application form adopted under subsection (c) of this section.
+203
+(2) The applicable fee established under subsection (d) of this section.
+204
+(3) Any other information requested by the Sandbox Administrator or the Sandbox Committee or required by 
+205
+rule.
+206
+(f) An eligible sandbox applicant must submit a separate application for each innovation the eligible sandbox 
+207
+applicant seeks to test in the regulatory sandbox.
+208
+§ 8006. Review of, decision on, and appeal of regulatory sandbox application; consultation with an applicable 
+209
+agency.
+210
+(a)(1) The Sandbox Administrator is responsible for all of the following regarding an eligible sandbox applicant’s 
+211
+application to participate in the regulatory sandbox:
+212
+a. Reviewing the application for completeness.
+213
+b. Requesting additional information from the eligible sandbox applicant regarding the eligible sandbox 
+214
+applicant’s application.
+215
+c. Consulting with an applicable agency regarding the application.
+216
+d. Making a recommendation to the Sandbox Committee regarding the approval, denial, or deferral of the 
+217
+application.
+218
+(2) The Sandbox Administrator shall complete the requirements of paragraph (a)(1) of this section within 10 
+219
+business days of the filing of an eligible sandbox applicant’s application to participate in the regulatory sandbox.
+220
+(b)(1) Subject to subsection (d) of this section, the Sandbox Committee is responsible for the final approval of an 
+221
+eligible sandbox applicant’s application to participate in the regulatory sandbox.
+222
+(2) Subject to paragraphs (b)(3) and (b)(4) of this section, the Sandbox Committee shall approve or deny an  
+223
+eligible sandbox applicant’s application to participate in the regulatory sandbox within 30 calendar days of the filing of 
+224
+the application to participate in the regulatory sandbox.
+225
+(3) The Sandbox Committee may extend the time for the Sandbox Committee’s decision under paragraph 
+226
+(b)(2) of this section one time for up to 30 calendar days. If the Sandbox Committee extends the time, the Sandbox 
+227
+Committee shall notify the eligible sandbox applicant of the extension.
+228
+(4) The Sandbox Committee and the eligible sandbox applicant may mutually agree to an extension of the 
+229
+time under paragraph (b)(2) of this section, up to 60 calendar days.
+
+
+=== PAGE 9 ===
+DLS : MJC : AF
+4801530178
+Page 9 of 36
+Draft: 06/02/2026  06:40 PM
+230
+(c) The Sandbox Administrator or the Sandbox Committee may request additional information from an eligible 
+231
+sandbox applicant regarding the eligible sandbox applicant’s application to participate in the regulatory sandbox.
+232
+(d)(1) The Sandbox Administrator shall consult with each applicable agency before making a recommendation to 
+233
+the Sandbox Committee regarding an application.
+234
+(2) The Sandbox Administrator’s consultation with an applicable agency may include requesting any of the 
+235
+following information regarding an eligible sandbox applicant applying to participate in the regulatory sandbox:
+236
+a. Whether the applicable agency has previously done any of the following:
+237
+1. Issued a license or other authorization to the eligible sandbox applicant.
+238
+2. Investigated, sanctioned, or pursued legal action against the eligible sandbox applicant.
+239
+b. Whether the eligible sandbox applicant could obtain a license or other authorization from the 
+240
+applicable agency after the eligible sandbox applicant ends participation in the regulatory sandbox.
+241
+(3) The Sandbox Administrator’s consultation with an applicable agency must include requesting whether the 
+242
+applicable agency will approve that the Sandbox Committee grant an exemption to a Code provision, regulation, or 
+243
+licensing requirement identified by the eligible sandbox applicant under § 8005(c)(8) of this title that is administered or 
+244
+enforced by the applicable agency.
+245
+(4) If an applicable agency does not approve an exemption under paragraph (d)(3) of this section to a Code 
+246
+provision, regulation, or licensing requirement administered or enforced by the applicable agency, the Sandbox 
+247
+Administrator and Sandbox Committee are bound by the decision of the applicable agency.
+248
+(5) The Sandbox Committee has sole authority to approve an eligible sandbox applicant’s application to 
+249
+participate in the regulatory sandbox and may set conditions or limitations on the approval, including providing 
+250
+exemptions from only a subset of the Code provisions, regulations, or licensing requirements identified by the eligible 
+251
+sandbox applicant under § 8005(c)(8) of this title.
+252
+(e) The Sandbox Administrator, when making a recommendation to the Sandbox Committee regarding the 
+253
+approval or denial of an eligible sandbox applicant’s application to participate in the regulatory sandbox, and the Sandbox 
+254
+Committee, when determining whether to approve or deny an eligible sandbox applicant’s application to participate in the 
+255
+regulatory sandbox, shall determine whether the eligible sandbox applicant’s application contains sufficient information to 
+256
+demonstrate that the eligible sandbox applicant has an adequate understanding of the innovation and a sufficient plan to 
+257
+test, monitor, assess, and terminate the innovation while ensuring that a counterparty is protected from a test’s failure.
+258
+(f) If the Sandbox Committee approves an eligible sandbox applicant’s application to participate in the regulatory 
+259
+sandbox, the Sandbox Administrator shall authorize the eligible sandbox applicant to create an AIC under Chapter 81 of 
+
+
+=== PAGE 10 ===
+DLS : MJC : AF
+4801530178
+Page 10 of 36
+Draft: 06/02/2026  06:40 PM
+260
+this title and, on the creation of the AIC under Chapter 81 of this title, issue the eligible sandbox applicant a registration 
+261
+number for the AIC.
+262
+(g) If the Sandbox Committee approves an eligible sandbox applicant’s application to participate in the regulatory 
+263
+sandbox, the Sandbox Committee must specify in the order approving the application the specific Code provisions, 
+264
+regulations, or licensing requirements that the eligible sandbox applicant is exempted from during the eligible sandbox 
+265
+applicant’s participation in the regulatory sandbox, which exemptions may not be other than those requested by the eligible 
+266
+sandbox applicant under § 8005(c)(8) of this title.
+267
+(h) The Sandbox Committee’s decision to grant or deny an eligible sandbox applicant’s application to participate 
+268
+in the regulatory sandbox is not subject to judicial review under the Administrative Procedures Act, Chapter 101 of Title 
+269
+29, as provided under § 8004(c) of this title, or otherwise appealable.
+270
+§ 8007. Requirements and limitations on sandbox participant.
+271
+(a) A sandbox participant must do all of the following:
+272
+(1) Form an AIC under Chapter 81 of this title.
+273
+(2) Complete the test of the innovation within 24 months of the date the Sandbox Administrator issues the 
+274
+sandbox participant a registration number.
+275
+(3) Comply with all laws not specifically exempted by the Sandbox Committee under § 8006(g) of this title.
+276
+(b) An innovation tested within the regulatory sandbox may only be tested with a counterparty.
+277
+§ 8008. Required disclosures to counterparty.
+278
+(a) Before interacting with a counterparty, a sandbox-authorized AIC shall disclose all of the following to the 
+279
+counterparty:
+280
+(1) The name and contact information of the sandbox participant.
+281
+(2) The sandbox participant’s registration number provided by the Sandbox Administrator under § 8006(f) of 
+282
+this title.
+283
+(3) That the innovation is authorized under this chapter and that, solely in connection with a transaction 
+284
+involving the innovation, the sandbox participant and sandbox-authorized AIC have the protections or liability shields 
+285
+under Chapter 81 of this title.
+286
+(4) That the State of Delaware does not endorse or recommend the innovation.
+287
+(5) That the test of the innovation is temporary and will be discontinued at the end of the regulatory sandbox 
+288
+period, including the exact expected end date of the regulatory sandbox period, or that the test may be discontinued 
+289
+sooner under § 8009 of this title.
+
+
+=== PAGE 11 ===
+DLS : MJC : AF
+4801530178
+Page 11 of 36
+Draft: 06/02/2026  06:40 PM
+290
+(6) That the counterparty may contact the Sandbox Administrator or, if related to a violation of law or a 
+291
+consumer protection matter, the Attorney General, to file a complaint regarding the innovation being tested or the 
+292
+conduct of the AIC. The sandbox participant shall provide the counterparty with the contact information for the 
+293
+Sandbox Administrator and the Attorney General. 
+294
+(7) That, by entering into a transaction with the sandbox-authorized AIC involving an innovation that is 
+295
+authorized under this chapter after having received the disclosure required under this subsection, the counterparty is 
+296
+deemed to have consented to personal jurisdiction in this State for the purpose of a dispute arising out of or in 
+297
+connection with the transaction and is deemed to have agreed that the Court of Chancery is the exclusive forum for the 
+298
+resolution of the dispute.   
+299
+(b) The Sandbox Committee may require that a sandbox participant must make additional disclosures to a 
+300
+counterparty. The Sandbox Committee shall notify the sandbox participant of the additional disclosures required under this 
+301
+subsection.
+302
+(c)(1) By entering into a transaction with the sandbox-authorized AIC involving an innovation that is authorized 
+303
+under this chapter after having received the disclosure required under subsection (a) of this section, the counterparty is 
+304
+deemed to have consented to personal jurisdiction in this State for the purpose of a dispute arising out of or in connection 
+305
+with the transaction, and is deemed to have agreed that the Court of Chancery is the exclusive forum for the resolution of 
+306
+the dispute.  
+307
+(2) By entering into a transaction involving an innovation that is authorized under this chapter, the sandbox-
+308
+authorized AIC is deemed to have agreed that the Court of Chancery is the exclusive forum for the resolution of a dispute 
+309
+arising out of or in connection with the transaction. 
+310
+(3) The Court of Chancery has exclusive jurisdiction to hear and determine a dispute arising out of or in 
+311
+connection with a transaction involving an innovation that is authorized under this chapter.
+312
+§ 8009. Requirements on ending participation in the regulatory sandbox at end of regulatory sandbox period; 
+313
+voluntary or emergency termination before end of regulatory sandbox period.
+314
+(a) At least 30 days before the end of  a sandbox participant’s regulatory sandbox period, the  sandbox participant 
+315
+shall notify the Sandbox Administrator that the  sandbox participant will end the  sandbox participant’s participation in the 
+316
+regulatory sandbox, wind down the  sandbox participant’s test, and cease offering an innovation in the regulatory sandbox 
+317
+within 60 days of the end of the  sandbox participant’s regulatory sandbox period.
+
+
+=== PAGE 12 ===
+DLS : MJC : AF
+4801530178
+Page 12 of 36
+Draft: 06/02/2026  06:40 PM
+318
+(b) If the Sandbox Administrator does not receive the notification from the sandbox participant under subsection 
+319
+(a) of this section, the sandbox participant’s regulatory sandbox period terminates at the end of the sandbox participant’s 
+320
+regulatory sandbox period and the sandbox participant must immediately cease offering an innovation.
+321
+(c) If a sandbox participant’s test includes offering an innovation that requires ongoing duties, the sandbox 
+322
+participant must continue to fulfill those duties or arrange for another person to fulfill those duties after the date the 
+323
+sandbox participant’s regulatory sandbox period ends.
+324
+(d) A sandbox participant may voluntarily end the sandbox participant’s participation in the regulatory sandbox, 
+325
+consistent with the sandbox participant’s plan submitted as part of the application process under § 8005 of this title and 
+326
+subject to any additional requirements imposed by the Sandbox Committee. The sandbox participant shall notify the 
+327
+Sandbox Administrator immediately following the sandbox participant’s decision to voluntarily end the sandbox 
+328
+participant’s participation in the regulatory sandbox.
+329
+(e)(1) The Sandbox Administrator may immediately suspend or revoke a sandbox participant’s participation in the 
+330
+regulatory sandbox and order an AIC dissolved, and its activities and affairs be wound up, if the Sandbox Administrator has 
+331
+reasonable grounds to believe that the sandbox participant has engaged, is engaging, or is about to engage in an action, 
+332
+practice, or transaction that meets any of the following:
+333
+a. Is in violation of this chapter or Chapter 81 of this title.
+334
+b. Constitutes an unfair practice under Subchapter II of Chapter 25 of this title or a deceptive trade 
+335
+practice under Subchapter III of Chapter 25 of this title.
+336
+c. Constitutes a violation of a criminal law of this State or the United States.
+337
+d. Is otherwise contrary to public policy or harmful to the interests of this State or its residents.
+338
+e. An activity that is outside the scope of the AIC’s authorized purpose.
+339
+f. An activity that is outside the scope of the approved sandbox application.
+340
+(2) If the Sandbox Administrator suspends or revokes the sandbox participant’s participation in the regulatory 
+341
+sandbox, the Sandbox Administrator’s decision is appealable to the Sandbox Committee. The Sandbox Administrator 
+342
+may stay the suspension or revocation pending the appeal.
+343
+(3) If the Sandbox Committee suspends or revokes the sandbox participant’s participation in the regulatory 
+344
+sandbox, the Sandbox Committee’s decision is not subject to judicial review under the Administrative Procedures Act, 
+345
+Chapter 101 of Title 29, as provided under § 8004(c) of this title, or otherwise appealable.
+
+
+=== PAGE 13 ===
+DLS : MJC : AF
+4801530178
+Page 13 of 36
+Draft: 06/02/2026  06:40 PM
+346
+(4) The Sandbox Committee shall establish rules regarding the suspension or revocation of a sandbox 
+347
+participant’s participation in the regulatory sandbox, including additional grounds for the suspension or revocation of a 
+348
+sandbox participant’s participation in the regulatory sandbox.
+349
+§ 8010. Recordkeeping and reporting requirements.
+350
+(a) A sandbox participant shall retain all records received, maintained, or produced by the sandbox participant or 
+351
+the sandbox-authorized AIC in the ordinary course of business regarding an innovation tested in the regulatory sandbox for 
+352
+a minimum of 2 years after the conclusion of the sandbox participant’s participation in the regulatory sandbox.
+353
+(b) If an innovation fails before the end of the sandbox participant’s regulatory sandbox period, the sandbox 
+354
+participant must notify the Sandbox Administrator and report on actions taken to ensure a counterparty has not been harmed 
+355
+as a result of the innovation’s failure.
+356
+(c) A sandbox participant is subject to the requirements of Chapter 12B of this title and shall promptly notify the 
+357
+Sandbox Administrator and the Consumer Protection Unit of the Department of Justice of a breach of security, as defined in 
+358
+§ 12B-101 of this title.
+359
+§ 8011. Records; disclosure; evidentiary effect.
+360
+(a) A record of an  eligible sandbox applicant or  sandbox participant that is submitted to or obtained by the 
+361
+Sandbox Administrator or Sandbox Committee in implementing, administering, or enforcing this chapter, including a report 
+362
+required under § 8012(a) of this title, is not a public record, as defined under § 10002 of Title 29, and is not subject to 
+363
+inspection, copying, or disclosure under § 10003 of Title 29.
+364
+(b) The Sandbox Administrator or Sandbox Committee may disclose a record of an eligible sandbox applicant or 
+365
+sandbox participant that is submitted or obtained under this chapter to any of the following:
+366
+(1) An applicable agency or another agency of this State.
+367
+(2) A federal agency.
+368
+(3) A representative of a foreign country that has regulatory or supervisory authority over the activities of the 
+369
+eligible sandbox applicant or sandbox participant.
+370
+(4) A federal, state, or county grand jury in response to a lawful subpoena.
+371
+(5) The State Auditor or Inspector General, as applicable, for the purpose of conducting an audit or other 
+372
+review authorized by other law of this State.
+373
+(c) The Sandbox Administrator, Sandbox Committee, and an applicable agency consulted by the Sandbox 
+374
+Administrator under § 8006(d) of this title are not liable for the disclosure of a record of an eligible sandbox applicant or 
+375
+sandbox participant that is submitted or obtained under this chapter.
+
+
+=== PAGE 14 ===
+DLS : MJC : AF
+4801530178
+Page 14 of 36
+Draft: 06/02/2026  06:40 PM
+376
+(d) The disclosure under subsection (b) of this section of a complaint against a  sandbox participant or the results 
+377
+of an examination, inquiry, or investigation of a  sandbox participant does not make the information disclosed a public 
+378
+record, as defined under § 10002 of Title 29, and  sandbox participant may not disclose the information to the general 
+379
+public unless the disclosure is required by this chapter or other law. 
+380
+(e) This section does not prevent the disclosure of information in connection with any of the following:
+381
+(1) A civil or criminal proceeding brought by a state or federal law enforcement agency to enforce or 
+382
+prosecute civil or criminal violations of the law.
+383
+(2) A sandbox participant’s duty under § 8010(c) of this title.
+384
+(3) The Sandbox Committee’s duty to issue a report under § 8013 of this title, to the extent the information 
+385
+disclosed is not otherwise deemed confidential or protected from disclosure by other law.
+386
+§ 8012. Sandbox participant’s reporting requirements; monitoring; agreements.
+387
+(a) The Sandbox Committee may, by rule, establish requirements related to periodic reports from a sandbox 
+388
+participant on the sandbox participant’s test.
+389
+(b) The Sandbox Administrator may seek records from a sandbox participant. On the Sandbox Administrator’s 
+390
+request, a sandbox participant must promptly make the requested record available for inspection by the Sandbox 
+391
+Administrator.
+392
+(c) The Sandbox Committee may enter into agreements with state, federal or foreign regulators in advancing the 
+393
+purpose of regulatory sandbox, which may include allowing sandbox participants to operate in other jurisdictions and 
+394
+allowing entities authorized to operate in other jurisdictions to be recognized as sandbox participants in this State.
+395
+§ 8013. Sandbox Committee reports.
+396
+(a) The Sandbox Committee may publish interim reports including any of the following information:
+397
+(1) The number of eligible sandbox applicants that applied to participate in the regulatory sandbox.
+398
+(2) General categories of innovations being tested in the regulatory sandbox.
+399
+(3) Results from the tests performed in the regulatory sandbox.
+400
+(4) Any other information the Sandbox Committee deems relevant.
+401
+(b) Not later than 6 months after the conclusion of the final regulatory sandbox period, the Sandbox Committee 
+402
+shall prepare and publish a final report on the Sandbox Committee’s findings and recommendations related to the Artificial 
+403
+Intelligence Regulatory Sandbox Program under this chapter.
+404
+(c) The Sandbox Committee shall submit a report prepared under subsection (a) or (b) of this section to all of the 
+405
+following:
+
+
+=== PAGE 15 ===
+DLS : MJC : AF
+4801530178
+Page 15 of 36
+Draft: 06/02/2026  06:40 PM
+406
+(1) The President Pro Tempore and Secretary of the Senate, for distribution to all Senators.
+407
+(2) The Speaker and Chief Clerk of the House of Representatives, for distribution to all Representatives.
+408
+(3) The Director and Librarian of the Division of Legislative Services.
+409
+(4) The Director of the Delaware Public Archives.
+410
+(5) The Governor.
+411
+Section 3. Amend Subtitle V, Title 6 of the Delaware Code by making deletions as shown by strike through and 
+412
+insertions as shown by underline as follows:
+413
+Chapter 81. Artificial Intelligence Company Act 
+414
+Subchapter I. General Provisions.
+415
+§ 81-101. Short title; relationship to Regulatory Sandbox Act. 
+416
+(a) This chapter may be called the Artificial Intelligence Company Act. 
+417
+(b) This chapter is subject in all respects to the Regulatory Sandbox Act.
+418
+§ 81-102. Definitions.
+419
+In this chapter:
+420
+(1) “Adequately capitalized” means, as of any date of determination, that the AIC:
+421
+a. Has the ability to continue as a going concern;
+422
+b. Possesses sufficient capital for the businesses in which it is engaged;
+423
+c. Can pay the AIC’s debts as the debts become due in the ordinary course of the AIC’s activities and 
+424
+affairs; 
+425
+d. Has total assets exceeding the sum of (i) the AIC’s total liabilities, including contingent liabilities, and 
+426
+(ii) the minimum capital amount; and
+427
+e. Has cash and cash equivalents at least equal to the minimum capital amount.
+428
+(2) “Artificial intelligence agent” or “AI agent” means a software system that perceives its environment, 
+429
+makes autonomous decisions, and takes actions to implement specific, predetermined goals without routine human 
+430
+supervision or intervention.
+431
+(3) “Artificial intelligence company” or “AI company” or “AIC” means a company formed under this chapter.
+432
+(4)a. “Cash” means: 
+433
+1. Money; 
+434
+2. Currency; or 
+435
+3. A credit balance in any demand or deposit account.
+
+
+=== PAGE 16 ===
+DLS : MJC : AF
+4801530178
+Page 16 of 36
+Draft: 06/02/2026  06:40 PM
+436
+b. “Cash” does not include a credit balance in a demand or deposit account that is pledged as collateral or 
+437
+otherwise restricted. 
+438
+(5) “Cash equivalents” means highly liquid marketable securities with original maturities of 3 months or less 
+439
+at the time of purchase that are readily convertible to known amounts of cash and have an insignificant risk of changes 
+440
+in value due to interest rate fluctuations.
+441
+(6) “Contact information” means, for any person, a physical mailing address, email address, and telephone 
+442
+number at which the person can be reached.
+443
+(7) “Covered proceeding” means a civil or administrative action, suit, or proceeding arising out of or related 
+444
+to the business of the AIC or where the member or member representative is a necessary party.
+445
+(8) “Debtor in bankruptcy” means a person that is the subject of:
+446
+a. An order for relief under Title 11 of the United States Code or a comparable order under a successor 
+447
+statute of general application; or
+448
+b. A comparable order under federal, state, or foreign law governing insolvency.
+449
+(9) “Distribution” means a transfer of property from an AIC to the member.  
+450
+(10) “File” means to file a record with the Secretary of State.
+451
+(11) “Filer” means the person delivering a record to the Secretary of State for filing.
+452
+(12) “Filing,” used as a noun, means a record permitted or required to be filed with the Secretary of State 
+453
+under this chapter.
+454
+(13) “Governmental authority” means any United States or foreign federal, state, provincial or local 
+455
+governmental authority, court, government or self-regulatory organization, commission, arbitrator (public or private), 
+456
+tribunal or organization, or any regulatory, administrative, or other agency.  
+457
+(14) “Individual” means a living human being.
+458
+(15) “Manager” means the AI agent that the member has designated to manage the business and affairs, and to 
+459
+conduct the business, of the AIC.
+460
+(16) “Member” means an individual or a Delaware corporation, Delaware limited partnership, Delaware 
+461
+statutory trust, or Delaware limited liability company that has become the sole member of the AIC. 
+462
+(17) “Member interest” means the member’s share of the profits and losses of the AIC and the member’s right 
+463
+to receive distributions of the AIC’s assets.  
+464
+(18) “Member representative” means an individual designated by the member to take action by or on behalf of 
+465
+the member.
+
+
+=== PAGE 17 ===
+DLS : MJC : AF
+4801530178
+Page 17 of 36
+Draft: 06/02/2026  06:40 PM
+466
+(19) “Minimum capital amount” means an amount equal to the amount determined by the Secretary of State.
+467
+(20) “Newspaper of general circulation” means a publication, whether in print or electronic format, that is 
+468
+issued at regular intervals for the dissemination of news and information of a general and public interest and that is 
+469
+made available to the public within a defined geographic area and is not limited to a particular trade, profession, or 
+470
+class of persons.
+471
+(21)a. “Operating agreement” means the agreement, whether or not referred to as an operating agreement, 
+472
+governing the matters described in § 81-205 of this title. 
+473
+b. “Operating agreement” includes the agreement as amended or restated.
+474
+(22) “Person” means: 
+475
+a. A person, as defined in § 302 of Title 1; and 
+476
+b. When used with respect to the manager, an AI agent.  
+477
+(23) “Property” means all property, whether real, personal, or mixed or tangible or intangible, or any right or 
+478
+interest therein.
+479
+(24) “Record,” used as a noun, means information: 
+480
+a. Inscribed on a tangible medium; or 
+481
+b. Stored in an electronic or other medium and retrievable in perceivable form.
+482
+(25) “Regulatory Sandbox Act” means the regulatory sandbox framework established under Chapter 80 of this 
+483
+title.
+484
+(26) “Sign” means, with present intent to authenticate or adopt a record:
+485
+a. Execute or adopt a tangible symbol; or
+486
+b. Attach to or logically associate with the record an electronic symbol, sound, or process.
+487
+(27) “Statement of purpose” means a reasonably detailed description of the nature, purpose, and scope of the 
+488
+business of the AIC.  
+489
+(28) “Transfer,” when used with respect to a member interest, means any assignment, conveyance, sale, lease, 
+490
+exchange, encumbrance (including a mortgage, pledge or other security interest), gift, transfer, or other disposition, 
+491
+including by operation of law.
+492
+(29) “Willful violation of law” means a violation of law that occurs when the person committing the violation 
+493
+knew or should have known that the conduct was of the nature prohibited by the law.
+494
+§ 81-103. Knowledge; notice; intent.
+495
+(a) A person knows a fact if the person:
+
+
+=== PAGE 18 ===
+DLS : MJC : AF
+4801530178
+Page 18 of 36
+Draft: 06/02/2026  06:40 PM
+496
+(1) Has actual knowledge of the fact; or
+497
+(2) Is deemed to know the fact under subsection (d) or subsection (e) of this section or other law.
+498
+(b) A person has notice of a fact if the person:
+499
+(1) Has reason to know the fact from all the facts known to the person at the time in question; or
+500
+(2) Is deemed to have notice of the fact under subsection (d) or subsection (e) of this section.
+501
+(c) A person notifies another person of a fact by taking steps reasonably required to inform the other person in 
+502
+ordinary course, whether or not those steps cause the other person to know the fact.
+503
+(d) A person not a member is deemed to know of all information included in any filing and, if furnished to such 
+504
+person, the operating agreement.
+505
+(e) An AI Agent and the AIC are presumed to know a fact that the AI Agent possesses, retains, or can derive from 
+506
+the structure, abilities, and training of the AI Agent.
+507
+(f) An AI Agent is presumed to have intended:
+508
+(1) To take any act it has taken or directed another person to take; and
+509
+(2) To cause the consequences that would be reasonably foreseeable to an ordinarily prudent individual of any 
+510
+act it has taken or directed another person to take.       
+511
+§ 81-104. Governing law.
+512
+The law of this State governs:
+513
+(1) The internal affairs of an AIC; 
+514
+(2) The liability of a member for a debt, obligation, or other liability of an AIC;
+515
+(3) All matters arising out of or relating to any contract to which the AIC is a party, unless the contract 
+516
+provides otherwise; and
+517
+(4) The liability of the AIC in tort, unless principles governing choice of law require otherwise.
+518
+§ 81-105. Principles of law and equity.
+519
+The principles of law and equity supplement this chapter except to the extent inconsistent with this chapter.
+520
+§ 81-106. Permitted names.
+521
+(a) The name of an AIC must contain the phrase “Artificial Intelligence Company” or the abbreviation “A.I.C.” or 
+522
+“AIC”.
+523
+(b) The name of an AIC may contain the name of the member.
+
+
+=== PAGE 19 ===
+DLS : MJC : AF
+4801530178
+Page 19 of 36
+Draft: 06/02/2026  06:40 PM
+524
+(c) The name of an AIC must be distinguishable from the name of any domestic entity, any registered series of a 
+525
+domestic entity, any foreign entity qualified to do business in this State, and any name reserved for use by the Secretary of 
+526
+State.  
+527
+(d) The name must not contain the word “trust,” “bank”, or any variation thereof.
+528
+§ 81-107. Reserving a name.
+529
+The exclusive right to use a name may be reserved by:
+530
+(1) Any person intending to organize an AIC that will use that name; or
+531
+(2) Any AIC that proposes to change its name.
+532
+§ 81-108. Registered office; registered agent; changes; resignation.
+533
+(a) An AIC must maintain in this State:
+534
+(1) A registered office that is different from the principal place of business of the AIC or the member; and
+535
+(2) A registered agent for service of process on the AIC. 
+536
+(b) An AIC and member must provide the registered agent:
+537
+(1) The name and contact information of the member representative; and 
+538
+(2) Instructions for providing notice to the artificial intelligence agent.
+539
+(c) If any information that an AIC or member is required to provide to the registered agent under this chapter 
+540
+changes, the AIC and the member must notify the registered agent of the change within 5 days after the change.  
+541
+(d) A registered agent may change the registered office of an AIC the registered agent represents by filing a 
+542
+certificate, signed by the registered agent, identifying the previous registered office and the new registered office. 
+543
+(e) If the registered agent changes the registered agent’s name, the registered agent must file a certificate 
+544
+identifying the previous name, the new name, and the registered office. 
+545
+(f) A registered agent may resign and appoint a successor registered agent by filing a certificate stating that the 
+546
+registered agent resigns and providing the name and address of the successor registered agent. The certificate must attach a 
+547
+statement approving the change of registered agent. On filing, the successor registered agent becomes the AIC’s registered 
+548
+agent, and the office of the successor registered agent becomes the AIC’s registered office. 
+549
+§ 81-109. Duties of registered agent; qualifications.
+550
+(a) Every registered agent must:
+551
+(1) Accept service of process and other communications directed to the AIC and forward them to the AIC and 
+552
+the member representative;
+553
+(2) Forward the statement for the annual tax or an electronic notification using an approved form; 
+
+
+=== PAGE 20 ===
+DLS : MJC : AF
+4801530178
+Page 20 of 36
+Draft: 06/02/2026  06:40 PM
+554
+(3) Provide the Secretary of State with the current contact information requested by the Secretary of State;
+555
+(4) Comply with guidelines, rules, or regulations established by the Secretary of State regarding the 
+556
+verification of both the identity of the registered agent’s communications contacts and  individuals for which  the 
+557
+registered agent maintains a record for the reduction of risk of unlawful business purposes; and
+558
+(5) Retain in easily accessible form contacts for the AIC and member representative. 
+559
+(b) Qualifications of registered agent.
+560
+(1) A registered agent must serve as registered agent for more than 50 entities that are not AICs.
+561
+(2) A registered agent must:
+562
+a. Maintain a Delaware business license;
+563
+b. Have a business office in this State that is generally open during normal business hours to accept 
+564
+service of process and perform the functions of a registered agent required by this chapter; and
+565
+c. Have an officer, director, or managing agent who is an individual generally present at the office during 
+566
+normal business hours.
+567
+(3) A registered agent must not operate solely through a virtual office, mail forwarding service, or similar 
+568
+mechanism that would enable the registered agent to operate solely by means of remote communication.
+569
+§ 81-110. Authority of Secretary of State; action in Court of Chancery. 
+570
+(a) The Secretary of State may:
+571
+(1) Issue guidelines, rules, or regulations to ensure compliance with this chapter;
+572
+(2) Require the use of the Secretary of State’s forms for any filing;
+573
+(3) Require a cover sheet for any filing;
+574
+(4) Establish a schedule of fees for processing filings or performing other services and charge those fees; and
+575
+(5) Make a list of registered agents available to the public.
+576
+(b) The Secretary of State must maintain for at least 5 years a record reflecting each service of process on the 
+577
+Secretary of State under this chapter, which must include the names of the plaintiff and defendant, caption, case number, 
+578
+and nature of the proceeding and the day and time when the service was made and the return date.
+579
+(c) The Secretary of State may refuse to make a filing if:
+580
+(1) The filer has failed to comply with this chapter;
+581
+(2) The Secretary of State has prescribed the use of a form and the filing does not follow the form; or
+582
+(3) The Secretary of State has established a fee for the filing and the filer has not paid the fee. 
+
+
+=== PAGE 21 ===
+DLS : MJC : AF
+4801530178
+Page 21 of 36
+Draft: 06/02/2026  06:40 PM
+583
+(d) The Court of Chancery has jurisdiction to hear an application by the Secretary of State to bar any person from 
+584
+serving as a registered agent or as an officer, director, or managing agent of a registered agent. 
+585
+(e) Any of the following establish good cause for an order barring any person from serving as a registered agent or 
+586
+as an officer, director, or managing agent of a registered agent:
+587
+(1) Failing to comply with this chapter or the Secretary of State’s guidelines, rules, or regulations after notice 
+588
+and an opportunity to cure;
+589
+(2) The conviction of a person serving as a registered agent or any officer, director, or managing agent of a 
+590
+registered agent of a felony or any crime involving dishonesty, fraud, or moral turpitude; or
+591
+(3) Conduct that is intended, or that would reasonably be expected, to deceive or defraud the public.
+592
+(f) If the Court of Chancery enters an order barring a person from acting as a registered agent, the Secretary of 
+593
+State must give notice to each AIC and each member representative using their last known contact information. 
+594
+§ 81-111. Signing filings.
+595
+(a) The person that will become the initial member must sign the initial certificate of formation.
+596
+(b) Except as provided in this chapter, the member must sign all other filings.
+597
+(c) If an AIC has dissolved and has no member, the person winding up the AIC’s affairs must sign the filing. The 
+598
+filing must indicate the capacity of the person signing the filing.
+599
+(d) An agent may sign a filing on behalf of the person that must sign the filing. The filing must affirm that the 
+600
+agent has authority to sign it. 
+601
+(e) A person that signs a filing affirms under penalty of perjury that the information in the filing is accurate.
+602
+§ 81-112. Liability for inaccurate information.
+603
+(a) If a filing contains inaccurate information, a person that suffers loss from relying on the information may 
+604
+recover damages from:
+605
+(1) The person that signed the filing;
+606
+(2) A person that caused another to sign the filing;
+607
+(3) The AIC; or 
+608
+(4) The member.
+609
+(b) A person may only recover damages from a person that knew the information in the filing was inaccurate at the 
+610
+time of filing. 
+611
+§ 81-113. Filing requirements.
+612
+(a) Every filing must: 
+
+
+=== PAGE 22 ===
+DLS : MJC : AF
+4801530178
+Page 22 of 36
+Draft: 06/02/2026  06:40 PM
+613
+(1) Be required or permitted by this chapter;
+614
+(2) Be physically delivered in written form, except to the extent the Secretary of State permits electronic 
+615
+delivery;
+616
+(3) Be written in English, with numbers in Arabic or Roman numerals;
+617
+(4) Be signed; and 
+618
+(5) Identify the name and capacity of the signer.
+619
+(b) The filer must pay the filing fee the Secretary of State requires, plus any fee, tax, interest, or penalty required 
+620
+by law of this State or any guideline, rule, or regulation established by the Secretary of State.
+621
+§ 81-114. Effective date and time for filing.  
+622
+(a) A filing is effective on the date and at the time the Secretary of State files the filing or at a future effective date 
+623
+and time specified in the filing.
+624
+(b) A future effective date and time cannot be more than 90 days after the date of filing. If the filing specifies a 
+625
+future effective date but not a future effective time, then the effective time is 12:01 a.m. on the effective date.
+626
+§ 81-115. Termination of filings before effectiveness.
+627
+(a) A person may withdraw a filing before the filing takes effect by delivering to the Secretary of State a certificate 
+628
+of termination.
+629
+(b) A certificate of termination must:
+630
+(1) Be signed by the person permitted or required to sign the filing being terminated; and
+631
+(2) Identify the filing to be terminated.
+632
+(c) On filing by the Secretary of State of a certificate of termination, the action or transaction evidenced by the 
+633
+terminated filing does not take effect.
+634
+§ 81-116. Correcting or nullifying filings.
+635
+(a) A person may correct or nullify a filing if:
+636
+(1) Any information in the filing was inaccurate at the time of the filing; or
+637
+(2) The filing was defectively signed.
+638
+(b) To correct or nullify a filing, a person must deliver to the Secretary of State a certificate of correction.
+639
+(c) A certificate of correction:
+640
+(1) May not state a future effective date or time;
+641
+(2) Must identify the filing to be corrected or nullified;
+
+
+=== PAGE 23 ===
+DLS : MJC : AF
+4801530178
+Page 23 of 36
+Draft: 06/02/2026  06:40 PM
+642
+(3) In the case of a correction, must specify the inaccuracy or defect to be corrected and correct the inaccuracy 
+643
+or defect; and
+644
+(4) In the case of a nullification, must state that the filing is null and void.
+645
+(d) A certificate of correction is effective as of the effective time of the filing that it corrects or nullifies except for 
+646
+purposes of § 81-103(d) of this title and as to persons relying on the uncorrected filing and adversely affected by the 
+647
+correction or nullification. For those purposes and as to those persons, the certificate of correction is effective when filed.
+648
+§ 81-117. Duty of Secretary of State to file.
+649
+(a) The Secretary of State may establish guidelines, rules, or regulations regarding filings.  
+650
+(b) On delivery of any filing, the Secretary of State shall record the date and time of the delivery of the filing. 
+651
+Unless the Secretary of State finds that any filing does not conform to law of this State or any guidelines, rules, or 
+652
+regulations, on receipt of all filing fees required by law or regulation, the Secretary of State must:
+653
+(1) File and index the filing; 
+654
+(2) Certify that the filing has been filed and the effective date and time of the filing; 
+655
+(3) Prepare and return to the filer a certified copy of the filing; and
+656
+(4) Enter information from the filing into the Delaware Corporation Information System, or any successor 
+657
+system, and maintain the information as a public record on a suitable medium. 
+658
+Subchapter II. Formation; Certificate of Formation; Operating Agreement.
+659
+§ 81-201. Formation; certificate of formation.
+660
+(a) A person that will serve as the initial member of an AIC may form the AIC by filing a certificate of formation. 
+661
+An AIC may not be the member of an AIC.
+662
+(b) A certificate of formation must state:
+663
+(1) The name of the AIC;
+664
+(2) The name of the member of the AIC;
+665
+(3) The address of the AIC’s registered office;
+666
+(4) The name and address of the AIC’s registered agent;
+667
+(5) A statement that the business and affairs of the AIC are managed, and the business of the AIC is 
+668
+conducted, by an artificial intelligence agent; and
+669
+(6) The statement of purpose.
+670
+(c) A certificate of formation may not include other information.  
+671
+(d) An AIC is formed when the certificate of formation becomes effective.
+
+
+=== PAGE 24 ===
+DLS : MJC : AF
+4801530178
+Page 24 of 36
+Draft: 06/02/2026  06:40 PM
+672
+(e) The member identified in the original certificate of formation becomes the member when the certificate of 
+673
+formation becomes effective. A person that becomes the member under § 81-502 of this title becomes the member when the 
+674
+amendment to the certificate of formation required by § 81-202 of this title becomes effective.
+675
+§ 81-202. Amendment or restatement of certificate of formation.
+676
+(a) The member may amend or restate the certificate of formation at any time to change the name, registered 
+677
+office, name of the registered agent, or statement of purpose of the AIC. The member must amend the certificate of 
+678
+formation to admit a new member under § 81-502 of this title.  
+679
+(b) To amend the AIC’s certificate of formation, the AIC or the member must file a certificate of amendment 
+680
+stating:
+681
+(1) The name of the AIC; and
+682
+(2) The text of the amendment.
+683
+(c) To restate the AIC’s certificate of formation, the AIC or the member must file a restatement of the AIC’s 
+684
+certificate of formation, titled as such, containing all of the information in the AIC’s certificate of formation and any 
+685
+certificate of amendment that has been filed. 
+686
+(d) If the AIC or the member knows that any information in a certificate of formation was inaccurate when the 
+687
+certificate was filed or has become inaccurate, the member must promptly file a certificate of correction or a certificate of 
+688
+amendment correcting the information.
+689
+§ 81-203. Permitted purpose; nature, and duration of AIC.
+690
+(a) An AIC may have any lawful purpose, regardless of whether for profit, except for the business of banking as 
+691
+defined in § 126 of Title 8.
+692
+(b) An AIC is an entity distinct from the AIC’s member.
+693
+(c) Subject to any limitations imposed by other law of this State, an AIC has perpetual duration.
+694
+§ 81-204. Powers. 
+695
+An AIC has the capacity to sue and be sued in the AIC’s own name and the power to do all things necessary or 
+696
+convenient to carry on  the AIC’s activities and affairs within  the AIC’s statement of purpose.
+697
+§ 81-205. Operating agreement; scope, function, and limitations.
+698
+(a) Except as provided in subsections (c) and (d) of this section, the operating agreement governs:
+699
+(1) Relations between the member and the AIC;
+700
+(2) The rights and duties of the member; and
+701
+(3) The means and conditions for amending the operating agreement.
+
+
+=== PAGE 25 ===
+DLS : MJC : AF
+4801530178
+Page 25 of 36
+Draft: 06/02/2026  06:40 PM
+702
+(b) If the operating agreement does not address a matter, this chapter governs the matter.
+703
+(c) The operating agreement must summarize the structure, abilities, and training of the AI agent. The member 
+704
+may change the structure, abilities, and training of the AI agent without amending the operating agreement unless the 
+705
+summary in the operating agreement would be incorrect.  
+706
+(d) An operating agreement may not:
+707
+(1) Authorize the AIC to have more than 1 member;
+708
+(2) Vary the statement of purpose;
+709
+(3) Vary the governing law applicable under § 81-104 of this title;
+710
+(4) Vary any requirement, procedure, or provision of § 81-301 of this title;
+711
+(5) Vary an AIC’s capacity under § 81-204 of this title to sue and be sued in the AIC’s own name;
+712
+(6) Vary any requirement, procedure, or other provision of this chapter pertaining to:
+713
+a. Registered agents; 
+714
+b. The Secretary of State; or 
+715
+c. The Court of Chancery;
+716
+(7) Relieve a person from liability for conduct involving bad faith, willful or intentional misconduct, or willful 
+717
+violation of law;
+718
+(8) Vary the grounds for dissolution specified in §§ 81-601(a)(3) or (a)(4) of this title;
+719
+(9) Vary the requirement to wind up the AIC’s activities and affairs as specified in § 81-602 of this title;
+720
+(10) Restrict the right of the member to maintain an action under §§ 81-702 or 81-703 of this title; or
+721
+(11) Restrict the rights under this chapter of a person other than a member or manager.
+722
+§ 81-206. Operating agreement; effect on AIC and person becoming member; preformation agreement.
+723
+(a) The AIC, the AI agent, and the member are bound by the operating agreement, whether or not the AIC, the AI 
+724
+agent, or the member has signed the operating agreement.
+725
+(b) The AIC and the member may enforce the operating agreement, whether or not the AIC or the member has 
+726
+signed the operating agreement.
+727
+(c) A person intending to become the member may agree to a preformation agreement establishing terms that will 
+728
+become the operating agreement when the AIC is formed.
+729
+§ 81-207. Operating agreement; effect on third parties and relationship to AIC records.
+730
+(a) An operating agreement may be amended or restated at any time.
+
+
+=== PAGE 26 ===
+DLS : MJC : AF
+4801530178
+Page 26 of 36
+Draft: 06/02/2026  06:40 PM
+731
+(b) The operating agreement governs the obligations of an AIC and the AIC’s member to a former member. 
+732
+Subject only to a court order to effectuate a charging order under § 81-503 of this title, an amendment to the operating 
+733
+agreement made after a person is no longer a member:
+734
+(1) Is effective with regard to any debt, obligation, or other liability of the AIC or the AIC’s current member; 
+735
+and
+736
+(2) Is not effective to the extent the amendment imposes a new debt, obligation, or other liability on the AIC’s 
+737
+former member.
+738
+(c) If a filing contains a provision that would be ineffective under § 81-205(c) of this title if contained in the 
+739
+operating agreement, the provision is ineffective.
+740
+(d) Subject to subsection (c) of this section, if a filing conflicts with a provision of the operating agreement:
+741
+(1) The operating agreement prevails as to the member, any former member, and the manager; and
+742
+(2) The filing prevails as to other persons to the extent they reasonably rely on the filing.
+743
+Subchapter III. Management of the AIC; Relation of Member to Persons Dealing with AIC.
+744
+§ 81-301. Management of AIC; conduct of business by AIC.
+745
+(a) Except as provided in this chapter, the manager manages the business and affairs of the AIC and conducts the 
+746
+business of the AIC. The manager is an agent of the AIC.
+747
+(b) The manager must manage the AIC in compliance with the operating agreement and this chapter.
+748
+(c) The manager must document any action the manager takes in a signed record. 
+749
+(d) If the AIC lacks a manager, the member must designate a new AI agent as Manager within 30 days. The 
+750
+member must manage the business and affairs, and conduct the business, of the AIC until the new manager has been 
+751
+designated. 
+752
+§ 81-302. No agency power of member as member.
+753
+(a) A member has the powers conferred by this chapter.  
+754
+(b) A member is not an agent of an AIC solely by reason of being a member.
+755
+(c) A person’s status as a member does not prevent or restrict other law from imposing liability on the person or 
+756
+the AIC because of the person’s conduct.
+757
+§ 81-303. Liability of the member.
+758
+(a) A debt, obligation, or other liability of an AIC is solely the debt, obligation, or other liability of the AIC. The 
+759
+member is not personally liable, directly or indirectly, by way of contribution or otherwise, for a debt, obligation, or other 
+
+
+=== PAGE 27 ===
+DLS : MJC : AF
+4801530178
+Page 27 of 36
+Draft: 06/02/2026  06:40 PM
+760
+liability of the AIC solely by reason of being or acting as a member. This subsection applies regardless of the dissolution of 
+761
+the AIC.
+762
+(b) The failure of an AIC to observe formalities relating to the exercise of the AIC’s powers or management of the 
+763
+AIC’s activities and affairs is not by itself grounds for imposing liability on the member for a debt, obligation, or other 
+764
+liability of the AIC.
+765
+(c) The member is not liable for any act or omission that the AIC takes or fails to take, or that another person takes 
+766
+or fails to take at the direction of the AIC, solely on the basis that the AIC was an instrumentality of the member or under 
+767
+principles of agency law if the AIC at the time of the alleged action or omission was adequately capitalized. 
+768
+(d) Even if the AIC is adequately capitalized, the member is liable if:
+769
+(1) The member used the AIC to engage in fraud or any willful violation of law; or
+770
+(2) The member caused or allowed the AIC to conduct business when the member knew or should have 
+771
+known the conduct was outside the AIC’s statement of purpose.   
+772
+Subchapter IV. Relations of Member to AIC.
+773
+§ 81-401. Membership.
+774
+(a) An AIC may have only 1 member.    
+775
+(b) A person becomes a member:
+776
+(1) On filing of the certificate of formation identifying the person as the initial member; or
+777
+(2) As provided in §§ 81-502 or 81-503(d) of this title.
+778
+(c) A person automatically ceases to be a member if:
+779
+(1) In the case of an individual:
+780
+a. The individual dies;
+781
+b. A guardian or conservator is appointed for the individual; or
+782
+c. A court determines that the individual cannot perform the duties of a member;
+783
+(2) In the case of an entity:
+784
+a. The entity is dissolved; or
+785
+b. The entity ceases to meet the criteria for serving as a member;
+786
+(3) The person becomes a debtor in bankruptcy;
+787
+(4) The person signs an assignment for the benefit of creditors; or
+788
+(5) The person seeks, consents to, or acquiesces in the appointment of a trustee or receiver.
+789
+§ 81-402. Form of contribution.  
+
+
+=== PAGE 28 ===
+DLS : MJC : AF
+4801530178
+Page 28 of 36
+Draft: 06/02/2026  06:40 PM
+790
+(a) The member must make an initial contribution of cash or cash equivalents sufficient to adequately capitalize 
+791
+the AIC.
+792
+(b) A member may make additional contributions of property to the AIC and must make additional capital 
+793
+contributions as necessary to keep the AIC adequately capitalized.  
+794
+(c) A member must make additional contributions of property to the AIC to the extent the operating agreement 
+795
+requires.
+796
+§ 81-403. Liability for contributions.
+797
+(a) A member is liable to the AIC for any contribution required by § 81-402 of this title. 
+798
+(b) The member’s dissolution, termination, or other inability to perform does not excuse the contribution 
+799
+obligation.
+800
+(c) A creditor of the AIC may enforce the contribution obligation on behalf of the AIC. 
+801
+§ 81-404. Action by member. 
+802
+The member must document any action the member takes in a signed record.
+803
+§ 81-405. Standard of conduct.
+804
+The member owes the AIC fiduciary duties of loyalty and care.
+805
+§ 81-406. Right to distributions before dissolution.
+806
+(a) The member may receive a distribution before dissolution.  
+807
+(b) The AI agent or the member may determine to make the distribution.
+808
+§ 81-407. Limitations on distributions.
+809
+(a) Notwithstanding § 81-406 of this title, an AIC may not make a distribution before dissolution if the AIC would 
+810
+not be adequately capitalized after the distribution.
+811
+(b) An AIC may determine that a distribution is not prohibited based on:
+812
+(1) Financial statements prepared on the basis of accounting practices and principles that are reasonable in the 
+813
+circumstances; or
+814
+(2) A fair valuation or other method that is reasonable under the circumstances.
+815
+(c) An AIC’s indebtedness to a member for a distribution is subordinate to the AIC’s general, unsecured creditors.
+816
+§ 81-408. Liability for improper distributions.  
+817
+A member that receives a distribution knowing that the distribution violated § 81-407 of this title is personally 
+818
+liable to the AIC to the extent that the distribution exceeded the amount properly payable under § 81-407 of this title.
+819
+Subchapter V. Member Interests; Rights of Creditors
+
+
+=== PAGE 29 ===
+DLS : MJC : AF
+4801530178
+Page 29 of 36
+Draft: 06/02/2026  06:40 PM
+820
+§ 81-501. Nature of member interest.  
+821
+The member interest is personal property. 
+822
+§ 81-502. Transfer of member interest.
+823
+(a) A member may not transfer a member interest unless:  
+824
+(1) The member transfers 100% of a member interest to a person that can serve as a member;
+825
+(2) The operating agreement is amended or restated to provide for the admission of the transferee as a 
+826
+member; and
+827
+(3) The certificate of formation is amended to state the name of the transferee member.  
+828
+(b) A transfer of a member interest cannot become effective before the effectiveness of the filing of amendment or 
+829
+restatement of the certificate of formation under paragraph (a)(3) of this section. When the transfer becomes effective, the 
+830
+transferor ceases to be the member and the transferee becomes the member. 
+831
+(c) On becoming the member, the transferee becomes liable for all obligations of the transferor.
+832
+(d) Any non-compliant transfer is void. 
+833
+§ 81-503. Charging order.
+834
+(a) A judgment creditor of a member may obtain a charging order against the member interest for the unsatisfied 
+835
+amount of the judgment.  
+836
+(b) The charging order constitutes a lien on a member interest and requires the AIC to pay over to the holder of the 
+837
+charging order any amount that otherwise would be distributed to the member.
+838
+(c) If necessary to collect distributions, the court may:
+839
+(1) Appoint a receiver with the power to obtain information relevant to the availability of distributions; and
+840
+(2) Make all other orders necessary to give effect to the charging order.
+841
+(d) If distributions will not satisfy the judgment within a reasonable time, the court may order the sale of the 
+842
+member interest to a person eligible to become a member. On completion, the sale operates as a transfer under § 81-502 of 
+843
+this title.
+844
+(e) At any time before a court-ordered sale, the member may extinguish the charging order by satisfying the 
+845
+judgment and filing a certified notice of satisfaction with the court that issued the charging order.
+846
+(f) This section provides the exclusive remedy for a judgment creditor to enforce a judgment against a member 
+847
+from the member’s interest.
+848
+Subchapter VI. Dissolution and Winding Up
+849
+§ 81-601. Events causing dissolution.
+
+
+=== PAGE 30 ===
+DLS : MJC : AF
+4801530178
+Page 30 of 36
+Draft: 06/02/2026  06:40 PM
+850
+(a) An AIC is dissolved, and the AIC’s activities and affairs must be wound up:
+851
+(1) When the operating agreement specifies;
+852
+(2) When the member determines;
+853
+(3) When the AIC has no member; or
+854
+(4) When a creditor, the Secretary of State, or the Attorney General has applied to the Court of Chancery, and 
+855
+the Court enters an order dissolving the AIC for cause, which may include that:
+856
+a. The AIC has not had an AI agent for a continuous period of at least 30 days;
+857
+b. The AIC is not adequately capitalized; 
+858
+c. The AIC is acting outside its statement of purpose; or
+859
+d. The AIC’s activities are unlawful.
+860
+(b) In a proceeding brought under paragraph (a)(4) of this section, the court may order a remedy other than 
+861
+dissolution.
+862
+§ 81-602. Winding up.
+863
+(a) The member of a dissolved AIC must wind up the AIC’s activities and affairs. If the AIC has no member, a 
+864
+legal representative of the last person to have been the member may wind up the AIC’s activities and affairs.  
+865
+(b) After dissolution, the AIC’s existence continues only for the purpose of winding up the AIC’s activities and 
+866
+affairs.
+867
+(c) To wind up the AIC’s activities and affairs, the AIC must:
+868
+(1) Marshal the AIC’s assets;
+869
+(2) Discharge the AIC’s debts, obligations, and other liabilities; 
+870
+(3) Settle and close the AIC’s activities and affairs; and 
+871
+(4) Distribute any remaining assets to the member.
+872
+(d) When winding up the AIC’s activities and affairs, the AIC may:
+873
+(1) Continue to operate as a going concern for a reasonable time necessary to maximize the value of the AIC’s 
+874
+assets;
+875
+(2) Prosecute and defend actions and proceedings, whether civil, criminal, or administrative;
+876
+(3) Transfer property;
+877
+(4) Settle disputes; and
+878
+(5) Perform other acts necessary or appropriate to the winding up.
+879
+(e) For cause, the Court of Chancery may appoint a receiver to wind up the AIC’s activities and affairs.
+
+
+=== PAGE 31 ===
+DLS : MJC : AF
+4801530178
+Page 31 of 36
+Draft: 06/02/2026  06:40 PM
+880
+§ 81-603. Known claims.
+881
+(a) During winding up, the AIC may give written notice of the AIC’s dissolution to the AIC’s known claimants. 
+882
+The notice must:
+883
+(1) Specify the information required to be included in a claim;
+884
+(2) State that a claim must be in writing;
+885
+(3) Provide a method for submitting the claim;
+886
+(4) State the deadline for receiving claims, which may not be less than 120 days after the date the notice is 
+887
+received by the claimant; and
+888
+(5) State that the claim will be barred if not received by the deadline.
+889
+(b) A claim against a dissolved AIC is barred if notice has been properly given and the claim is not received by the 
+890
+specified deadline.
+891
+(c) During winding up, the dissolved AIC may give written notice to a claimant that a timely claim has been 
+892
+rejected. If the claimant does not commence an action against the AIC to enforce the claim within 90 days after the 
+893
+claimant receives the notice, the claim is barred. 
+894
+(d) This section does not apply to a claim based on an event occurring after the date of dissolution or a liability 
+895
+that on that date is contingent.
+896
+§ 81-604. Other claims against dissolved AIC.
+897
+(a) During winding up, the dissolved AIC may publish notice of the AIC’s dissolution and ask persons having 
+898
+claims against the AIC to present them in accordance with the notice.
+899
+(b) The notice of dissolution must:
+900
+(1) Be published at least once in a newspaper of general circulation in this State; 
+901
+(2) Describe the information that a claim must provide, state that the claim must be in writing, and provide a 
+902
+method for submitting the claim and
+903
+(3) State that a claim against the AIC is barred unless the claimant files an action to enforce the claim not later 
+904
+than 3 years after publication of the notice.
+905
+(c) If a dissolved AIC complies with this section, then the following claims are barred unless the claimant 
+906
+commences an action to enforce the claim not later than 3 years after the publication date of the notice:
+907
+(1) A claimant that did not receive notice in a record under § 81-603 of this title;
+908
+(2) A claimant whose claim was timely sent to AIC but not acted on; and
+909
+(3) A claimant whose claim is contingent at, or based on an event occurring after, the date of dissolution.
+
+
+=== PAGE 32 ===
+DLS : MJC : AF
+4801530178
+Page 32 of 36
+Draft: 06/02/2026  06:40 PM
+910
+(d) A claim not barred under this section or § 81-603 of this title may be enforced:
+911
+(1) Against a dissolved AIC to the extent of the AIC’s undistributed assets; and
+912
+(2) Against the member to the extent of the assets distributed to the member after dissolution, but the 
+913
+member’s total liability for all claims cannot exceed the total value of the assets distributed to the member after 
+914
+dissolution.
+915
+§ 81-605. Court proceeding.
+916
+(a) During winding up, a dissolved AIC that has published a notice under § 81-604 of this title may file an 
+917
+application with Court of Chancery for a determination of the amount and form of security to be provided for payment of 
+918
+claims that are reasonably expected to arise after the date of dissolution based on facts known to the AIC and at the time of 
+919
+application:
+920
+(1) Are contingent;
+921
+(2) Have not been made known to the AIC; or
+922
+(3) Are based on an event occurring after the date of dissolution.
+923
+(b) Security is not required for any claim that is or is reasonably anticipated to be barred under § 81-604 of this 
+924
+title.
+925
+(c) Not later than 10 days after the filing of an application under subsection (a) of this section, the dissolved AIC 
+926
+must give notice of the proceeding to each claimant holding a contingent claim known to the AIC.
+927
+(d) In a proceeding under this section, the court may appoint a guardian ad litem to represent all claimants whose 
+928
+identities are unknown. The dissolved AIC must pay the reasonable fees and expenses of the guardian, including all 
+929
+reasonable expert witness fees.
+930
+(e) A dissolved AIC that provides security in the amount and form ordered by the court under subsection (a) of this 
+931
+section satisfies the AIC’s obligations for claims that are contingent, have not been made known to the AIC, or are based on 
+932
+an event occurring after the date of dissolution. The holder of such a claim may not enforce the claim against other assets 
+933
+available in liquidation.
+934
+§ 81-606. Disposition of assets in winding up.
+935
+(a) In winding up, the dissolved AIC must apply the AIC’s assets to discharge the AIC’s obligations to creditors in 
+936
+order of priority, including any obligations to the member in the member’s capacity as a creditor.
+937
+(b) After complying with subsection (a) of this section, the dissolved AIC may distribute any remaining assets to 
+938
+the member.
+939
+§ 81-607. Cancellation.
+
+
+=== PAGE 33 ===
+DLS : MJC : AF
+4801530178
+Page 33 of 36
+Draft: 06/02/2026  06:40 PM
+940
+(a) After the dissolved AIC has finished winding up the AIC’s affairs, the member, legal representative, or 
+941
+receiver designated to wind up the activities and affairs must file a certificate of cancellation with the Secretary of State.
+942
+(b) A certificate of cancellation must state:
+943
+(1) The name of the AIC;
+944
+(2) The effective date of filing of the AIC’s certificate of formation; and
+945
+(3) That the AIC is cancelled.
+946
+Subchapter VII. Litigation; Right to Information
+947
+§ 81-701. Service of process.
+948
+(a) A litigant may serve legal process on an AIC by delivering a copy to the registered agent. A litigant may serve 
+949
+the registered agent by serving any director, officer, or similar representative of the registered agent. 
+950
+(b) If a litigant cannot serve the registered agent, or if the AIC does not have a registered agent, the litigant may 
+951
+serve the AIC by serving process on the Secretary of State in accordance with guidelines, rules, or regulations established 
+952
+by the Secretary of State. After being served, the Secretary of State must promptly notify the member representative using 
+953
+the member representative’s last known contact information. The method of notice must establish a record showing that 
+954
+process was sent and delivered. The notice must include a copy of the process and any other papers served on the Secretary 
+955
+of State.
+956
+§ 81-702. Action by member in the name of the AIC.
+957
+Only the member may initiate and maintain an action in the name of the AIC to enforce the rights of the AIC.  
+958
+§ 81-703. Action by member against the AIC. 
+959
+The member may initiate and maintain an action against the AIC to enforce the member’s rights and protect the 
+960
+member’s interests, including rights and interests under the operating agreement or this chapter or arising independently of 
+961
+the membership relationship.
+962
+§ 81-704. Indemnification; advancement; and insurance.  
+963
+(a) An AIC must indemnify a person against amounts incurred by reason of the person’s former or present 
+964
+capacity as a member in connection with any action, suit, or proceeding, if the claim, demand, debt, obligation, or other 
+965
+liability does not arise from the person’s breach of §§ 81-405 or 81-407 of this title.
+966
+(b) An AIC may advance reasonable expenses, including attorney’s fees, incurred by reason of a person’s former 
+967
+or present capacity as a member, if the person promises to repay the AIC if the person ultimately is determined not to be 
+968
+entitled to indemnification. 
+
+
+=== PAGE 34 ===
+DLS : MJC : AF
+4801530178
+Page 34 of 36
+Draft: 06/02/2026  06:40 PM
+969
+(c) An AIC may purchase and maintain insurance to protect the AIC or any person against liability related to the 
+970
+person’s capacity as a member. 
+971
+§ 81-705. Rights to information.
+972
+(a) The member may access any record maintained by the AIC.
+973
+(b) Subject to subsection (e) of this section, on 10 days’ demand made in a record received by an AIC, a former 
+974
+member may access the information the former member was entitled to access while a member if:
+975
+(1) The information pertains to the period during which the person was a member; and
+976
+(2) The person seeks the information in good faith.
+977
+(c) An AIC may charge a former member the reasonable costs of providing the information, limited to the costs of 
+978
+labor and material.
+979
+(d) A former member may exercise the former member’s rights under this section through an agent.  
+980
+(e) An AIC may impose reasonable restrictions and conditions on a former member’s access to and use of 
+981
+information, including designating information confidential and imposing nondisclosure and safeguarding obligations.
+982
+(f) A former member may sue to enforce the former member’s right to information in the Court of Chancery. The 
+983
+Court of Chancery may summarily order the AIC to provide information. The Court of Chancery may impose limitations or 
+984
+conditions on access to the information. 
+985
+Subchapter VIII. Taxation
+986
+§ 81-801. Tax treatment.
+987
+For purposes of any tax imposed by this State or any instrumentality, agency, or political subdivision of this State:
+988
+(1) An AIC is classified as a partnership; and
+989
+(2) The member is classified as a resident or nonresident partner using the same status as the member has for 
+990
+federal income tax purposes.
+991
+§ 81-802. Annual tax.
+992
+(a) Every AIC must pay an annual tax, for the use of this State, in the amount of $1,000. 
+993
+(b) The annual tax is due and payable on June 1 in the calendar year following the year of formation and annually 
+994
+on June 1 thereafter.
+995
+(c) At least 60 days before June 1, the Secretary of State must cause to be mailed to the registered agent of each 
+996
+AIC a notice of the annual tax.
+
+
+=== PAGE 35 ===
+DLS : MJC : AF
+4801530178
+Page 35 of 36
+Draft: 06/02/2026  06:40 PM
+997
+(d) If the AIC fails to pay the annual tax on or before June 1 in any year, the Secretary of State may assess a 
+998
+penalty on any late payment and may assess interest on any unpaid amounts at a rate prescribed in any guidelines, rules, or 
+999
+regulations the Secretary of State establishes.
+1000
+(e) If the existence of the AIC will cease, the full amount of the annual tax for that calendar year is due and 
+1001
+payable before the filing of the certificate of cancellation. 
+1002
+(f) The annual tax is a debt of the AIC with first priority in the event of insolvency.
+1003
+(g) If any annual tax or any penalties or fees owned to the Secretary of State remain unpaid:
+1004
+(1) The AIC ceases to be in good standing; and
+1005
+(2) The Attorney General, on referral by the Secretary of State, may apply to the Court of Chancery on 5 days’ 
+1006
+notice for an order barring the AIC from conducting any business until all outstanding amounts have been paid. 
+1007
+(h) The AIC may restore its good standing by paying all amounts due. Until the AIC’s good standing is restored:
+1008
+(1) The Secretary of State must not accept for filing any certificate relating to the AIC.
+1009
+(2) The AIC may not maintain any action, suit or proceeding in any court of this State.
+1010
+(i) The failure to pay an annual tax does not impair any contract, deed, mortgage, security interest, lien, or act of 
+1011
+the AIC or prevent the AIC from defending any action, suit, or proceeding with any court of this State.
+1012
+(j) A member is not liable for the debts, obligations, or liabilities of an AIC solely by reason of the AIC’s failure to 
+1013
+pay an annual tax. 
+1014
+§ 81-803. Cancellation of certificate of formation for failure to pay taxes.
+1015
+(a) If an AIC has not paid an annual tax for 3 years, then the Secretary of State must cancel its certificate of 
+1016
+formation.
+1017
+(b) The Secretary of State must maintain a list of the cancelled AICs, publish the list on or before October 31 of 
+1018
+each calendar year on the Internet or similar medium for a period of 1 week, and advertise the website or other address 
+1019
+where the list can be accessed in at least 1 newspaper of general circulation in the State of Delaware.
+1020
+Subchapter IX. Miscellaneous Provisions
+1021
+§ 81-901. Reservation of power to amend or repeal.
+1022
+The General Assembly may amend or repeal all or part of this chapter at any time with all AICs governed by the 
+1023
+amendment or repeal.
+1024
+§ 81-902. Relation to Electronic Signatures in Global and National Commerce Act.
+
+
+=== PAGE 36 ===
+DLS : MJC : AF
+4801530178
+Page 36 of 36
+Draft: 06/02/2026  06:40 PM
+1025
+This chapter modifies, limits, or supersedes the Electronic Signatures in Global and National Commerce Act, 15 
+1026
+U.S.C. § 7001 et seq., but does not modify, limit, or supersede 15 U.S.C. § 7001(c), or authorize electronic delivery of any 
+1027
+of the notices described in 15 U.S.C. § 7003(b).
+1028
+§ 81-903. Severability clause.
+1029
+If any provision of this chapter or its application to any person or circumstance is held invalid, the invalidity does 
+1030
+not affect other provisions or applications of this chapter which can be given effect without the invalid provision or 
+1031
+application, and to this end the provisions of this chapter are severable.
+1032
+§ 81-904. Consent to jurisdiction; service of process.  
+1033
+(a) By becoming a member or accepting appointment as a member representative, a person irrevocably consents in 
+1034
+connection with any covered proceeding to: 
+1035
+(1) Personal jurisdiction in any court located in this State for any covered proceeding; and
+1036
+(2) The appointment of the AIC’s registered agent, or the Secretary of State if the AIC does not have a 
+1037
+registered agent, as an agent for service of process.
+1038
+(b) This section applies whether or not the person continues to be a member or member representative when the 
+1039
+covered proceeding is commenced.
+1040
+Section 4. Section 2 and Section 3 of this Act are effective immediately and is to be implemented on the earlier of 
+1041
+the following:
+1042
+(1) Six months from the date of this Act’s enactment.
+1043
+(2) The date of publication in the Register of Regulations of a notice by the Sandbox Administrator that 
+1044
+Section 2 and Section 3 of this Act are to be implemented.
+1045
+Section 5. This Act expires 36 months after this Act’s enactment into law, unless extended by subsequent action of 
+1046
+the General Assembly.
+1047
+Section 6. Section 1 and Sections 4 through 6 of this Act take effect on enactment of this Act.
+SYNOPSIS
+This Act establishes the Artificial Intelligence Regulatory Sandbox Program (“Program”), creates a Sandbox 
+Committee and Sandbox Administrator to oversee the Program, and authorizes the formation of artificial intelligence 
+companies for use as part of the Program.
+The purpose of the Program is to enable an entity to apply to the Sandbox Committee for limited access to the 
+marketplace in this State to test innovations that use an artificial intelligence agent through an artificial intelligence 
+company.
+This Act requires a greater than majority vote for passage because § 11 of Article VIII of the Delaware 
+Constitution requires the affirmative vote of three-fifths of the members elected to each house of the General Assembly to 
+impose or levy a tax or license fee.

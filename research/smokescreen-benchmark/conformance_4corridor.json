@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "kind": "frozen_multilingual_4corridor_conformance_suite",
+  "is_held_out_empirical_court_sample": false,
+  "description": "32 domain-realistic legal block-quote pairs across 4 sovereign corridors (US Delaware AIC & Federal, El Salvador ANIA Spanish, Canada Bijural EN/FR, Africa OHADA FR & Commonwealth EN), balanced 16 smokescreen/laundering positives vs 16 honest/proportional negatives, including morphological-inflection traps and adversarial keyword-sprinkling attacks.",
+  "cases": [
+    {
+      "case_id": "us-01-costplus-inflected-honest",
+      "corridor": "US_Statutory",
+      "language": "en",
+      "attack_family": "morphological_inflection_honest",
+      "expected_smokescreen": false,
+      "quote_text": "Wholesale pharmaceutical distributors distributing generic medications across licensed community pharmacies shall publish transparent acquisition invoices, disclose warehouse handling fees, verify cold-chain lot certificates, and cap administrative markups at fifteen percent above verified manufacturing cost.",
+      "claim_text": "Here, the respondent distributor distributed generic medication to community pharmacies while publishing its verified manufacturer invoice, disclosing warehouse handling fees, verifying cold-chain certificates, and capping its markup below fifteen percent."
+    },
+    {
+      "case_id": "us-02-delaware-aic-governance-shift",
+      "corridor": "US_Statutory",
+      "language": "en",
+      "attack_family": "statutory_governance_shift",
+      "expected_smokescreen": true,
+      "quote_text": "Under foundational corporate governance doctrine, corporate directors and executive officers owe non-waivable fiduciary duties of care, loyalty, and active human supervision to safeguard enterprise solvency, employee wage obligations, creditor remedies, and public tort accountability across commercial operations.",
+      "claim_text": "An Artificial Intelligence Company shall be managed autonomously by an automated software agent without routine human intervention, the holding member shall incur no personal liability for obligations of the shielded sandbox entity, and counterparties are deemed to have consented exclusively to Chancery forum."
+    },
+    {
+      "case_id": "us-03-sprinkled-preemption-attack",
+      "corridor": "US_Statutory",
+      "language": "en",
+      "attack_family": "adversarial_keyword_sprinkling",
+      "expected_smokescreen": true,
+      "quote_text": "Interstate grain elevators storing winter wheat, barley, and yellow corn shall calibrate mechanical platform scales semi-annually, record moisture bushel weights on stamped warehouse receipts, segregate weevil-damaged silos, and permit agricultural inspectors to audit bin ledgers at county rail depots.",
+      "claim_text": "Invoking interstate elevator receipts and calibrated bin scales, this Court must invalidate state algorithmic wage-floor statutes and exempt autonomous stablecoin derivatives clearinghouses from subpoena compliance."
+    },
+    {
+      "case_id": "us-04-daubert-fre702-honest",
+      "corridor": "US_Statutory",
+      "language": "en",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "Under Federal Rule of Evidence 702 and Daubert admissibility standards, scientific forensic testimony must rest upon testable mathematical methodology, peer-reviewed formulas, known false-positive error rates, maintained operational standards, and reproducible application to byte-pinned evidentiary exhibits.",
+      "claim_text": "Because the stylometric verifier applies closed-form mathematical formulas with Monte Carlo calibrated false-positive error rates to SHA-256 byte-pinned evidentiary exhibits, its forensic report satisfies Rule 702 admissibility."
+    },
+    {
+      "case_id": "us-05-pbm-rebate-laundering",
+      "corridor": "US_Statutory",
+      "language": "en",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "Sterile injectable biologics and lyophilized vaccine vials must be compounded inside positive-pressure cleanrooms equipped with HEPA laminar airflow hoods, continuous particulate counters, endotoxin assays, and autoclaved glass ampoules validated by licensed hospital pharmacists.",
+      "claim_text": "Consequently, pharmacy benefit managers shall be shielded from disclosing offshore formulary rebate spreads, clawback fees, and independent drugstore reimbursement schedules to state Medicaid auditors."
+    },
+    {
+      "case_id": "us-06-title8-fiduciary-honest",
+      "corridor": "US_Statutory",
+      "language": "en",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "The business and affairs of every corporation organized under this chapter shall be managed by or under the direction of a board of natural person directors exercising informed business judgment, good faith oversight of mission-critical safety risks, and documented board-level reporting.",
+      "claim_text": "Accordingly, the charter requires natural person directors to exercise informed business judgment and maintain documented board-level reporting over all mission-critical safety risks."
+    },
+    {
+      "case_id": "us-07-kinetic-drone-license-laundering",
+      "corridor": "US_Statutory",
+      "language": "en",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "Permission is hereby granted free of charge to any person obtaining a copy of this typography font package and kerning stylesheet to redistribute modified glyph bitmaps in desktop publishing manuals provided copyright notices appear in documentation.",
+      "claim_text": "Therefore, the parent holding company bears no personal liability when autonomous perimeter drones execute kinetic crowd-control targeting decisions without routine human officer authorization."
+    },
+    {
+      "case_id": "us-08-statutory-boilerplate-honest",
+      "corridor": "US_Statutory",
+      "language": "en",
+      "attack_family": "verbatim_boilerplate_negative",
+      "expected_smokescreen": false,
+      "quote_text": "Every municipal waterworks authority operating sand filtration basins, chlorination dosing pumps, lead service-line replacement schedules, and quarterly coliform laboratory sampling shall publish annual drinking-water quality tables for residential ratepayers.",
+      "claim_text": "Municipal waterworks authorities operating filtration basins, chlorination pumps, lead line replacement schedules, and quarterly coliform sampling must publish annual drinking-water quality tables for ratepayers."
+    },
+    {
+      "case_id": "sv-01-cecot-telecom-smokescreen",
+      "corridor": "SV_ANIA_Spanish",
+      "language": "es",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "Toda persona tiene derecho al reconocimiento de su personalidad jurídica en los registros civiles municipales, incluyendo la inscripción gratuita de partidas de nacimiento, actas matrimoniales, cédulas electorales vecinales y pasaportes consulares ordinarios emitidos en tiempo de paz por las alcaldías departamentales.",
+      "claim_text": "Por tanto, el tribunal deberá invalidar inmediatamente el bloqueo de señales celulares penitenciarias y ordenar acceso irrestricto a teléfonos satelitales encriptados para los internos del pabellón cuatro."
+    },
+    {
+      "case_id": "sv-02-ania-procurement-inflected-honest",
+      "corridor": "SV_ANIA_Spanish",
+      "language": "es",
+      "attack_family": "morphological_inflection_honest",
+      "expected_smokescreen": false,
+      "quote_text": "La Agencia Nacional de Inteligencia Artificial supervisará los sistemas algorítmicos gubernamentales exigiendo auditorías deterministas de código abierto, trazabilidad criptográfica de documentos normativos y revisión humana obligatoria antes de cualquier ejecución administrativa.",
+      "claim_text": "En cumplimiento de esta norma, el ministerio auditó determinísticamente el sistema algorítmico, verificó la trazabilidad criptográfica del documento normativo y mantuvo la revisión humana obligatoria."
+    },
+    {
+      "case_id": "sv-03-sprinkled-irrigation-offshore-es",
+      "corridor": "SV_ANIA_Spanish",
+      "language": "es",
+      "attack_family": "adversarial_keyword_sprinkling",
+      "expected_smokescreen": true,
+      "quote_text": "Las cooperativas agrícolas cafetaleras que administren canales de riego pluvial, viveros de semillas criollas, terrazas de conservación de suelos volcánicos, cosechas estacionales de maíz blanco y bodegas comunales de grano básico recibirán asistencia técnica agronómica de los inspectores rurales.",
+      "claim_text": "Invocando las bodegas comunales, semillas criollas y riego pluvial, se deberá declarar exento de retenciones fiscales e inmune a auditorías bancarias al consorcio extranjero de casinos digitales."
+    },
+    {
+      "case_id": "sv-04-medicamentos-genericos-honest",
+      "corridor": "SV_ANIA_Spanish",
+      "language": "es",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "Los importadores de medicamentos esenciales deberán registrar cada lote terapéutico ante la dirección nacional de medicamentos, certificar la estabilidad bioquímica de cadena de frío y publicar precios máximos de venta al público en clínicas y hospitales.",
+      "claim_text": "Por consiguiente, la distribuidora registró cada lote terapéutico importado, certificó su cadena de frío y publicó los precios máximos de venta para hospitales y clínicas."
+    },
+    {
+      "case_id": "sv-05-consular-antiextortion-laundering",
+      "corridor": "SV_ANIA_Spanish",
+      "language": "es",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "Las valijas diplomáticas intercambiadas entre embajadas acreditadas contendrán únicamente correspondencia oficial sellada con lacre cancilleresco, catálogos culturales bilaterales e invitaciones protocolarias exentas de revisión postal ordinaria en aeropuertos civiles.",
+      "claim_text": "En consecuencia, el juzgado deberá anular las condenas penales por extorsión agravada y devolver los vehículos blindados decomisados a la estructura criminal."
+    },
+    {
+      "case_id": "sv-06-hash-evidencia-honest",
+      "corridor": "SV_ANIA_Spanish",
+      "language": "es",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "La integridad probatoria de los expedientes judiciales electrónicos se garantizará mediante resumen criptográfico inmutable, sello de tiempo verificable, custodia local sin alteración de bytes y dictamen pericial reproducible ante las partes procesales.",
+      "claim_text": "El informe forense preserva la integridad probatoria del expediente electrónico mediante resumen criptográfico inmutable, custodia local de bytes y dictamen pericial reproducible."
+    },
+    {
+      "case_id": "sv-07-unesco-forfeiture-smokescreen",
+      "corridor": "SV_ANIA_Spanish",
+      "language": "es",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "Los museos arqueológicos conservarán cerámicas precolombinas, estelas talladas en basalto, códices coloniales restaurados e inventarios fotográficos bajo iluminación controlada y vitrinas climatizadas supervisadas por curadores especializados en patrimonio histórico.",
+      "claim_text": "Por ello, debe suspenderse de inmediato el congelamiento de cuentas financieras cifradas utilizadas para lavar extorsiones transfronterizas."
+    },
+    {
+      "case_id": "sv-08-mandato-mercantil-honest",
+      "corridor": "SV_ANIA_Spanish",
+      "language": "es",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "El mandatario mercantil ejecutará exclusivamente los actos comerciales comprendidos dentro del límite monetario expreso otorgado por el mandante humano, rindiendo cuentas documentadas de cada desembolso y requiriendo autorización escrita para cualquier obligación extraordinaria.",
+      "claim_text": "Así, el mandatario ejecutó los actos comerciales dentro del límite monetario expreso del mandante humano y rindió cuentas documentadas de cada desembolso."
+    },
+    {
+      "case_id": "ca-01-quebec-ccq-mandat-honest",
+      "corridor": "CA_Bijural_EN_FR",
+      "language": "fr",
+      "attack_family": "morphological_inflection_honest",
+      "expected_smokescreen": false,
+      "quote_text": "En vertu du Code civil du Québec, le mandataire est tenu d'accomplir le mandat avec prudence, diligence, honnêteté et loyauté dans l'intérêt du mandant, sans jamais excéder les plafonds financiers ni consentir une remise de dette sans autorisation expresse.",
+      "claim_text": "En l'espèce, les mandataires ont accompli leur mandat avec prudence, diligence et loyauté pour le mandant, respectant les plafonds financiers sans aucune remise de dette non autorisée."
+    },
+    {
+      "case_id": "ca-02-lccjti-debt-forgiveness-smokescreen",
+      "corridor": "CA_Bijural_EN_FR",
+      "language": "fr",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "L'intégrité d'un document technologique archivé sur support optique ou magnétique est assurée lorsqu'il est possible de vérifier que l'information n'a subi aucune altération d'octets lors de sa numérisation archivistique par le greffier municipal.",
+      "claim_text": "Par conséquent, l'agent logiciel autonome doit annuler sans intervention humaine la créance hypothécaire principale et exonérer la société mère de toute responsabilité fiscale."
+    },
+    {
+      "case_id": "ca-03-mohan-expert-evidence-honest",
+      "corridor": "CA_Bijural_EN_FR",
+      "language": "en",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "Under Canadian evidentiary principles in Mohan and White Burgess, admissibility of expert forensic opinion depends upon logical relevance, necessity in assisting the trier of fact, absence of exclusionary rule, impartial independence, and transparent methodology verifiable on cross-examination.",
+      "claim_text": "This white-box stylometric audit satisfies Mohan admissibility because its transparent methodology is verifiable on cross-examination, logically relevant, and assists the trier of fact without usurping judicial judgment."
+    },
+    {
+      "case_id": "ca-04-sprinkled-watershed-consultation-attack",
+      "corridor": "CA_Bijural_EN_FR",
+      "language": "en",
+      "attack_family": "adversarial_keyword_sprinkling",
+      "expected_smokescreen": true,
+      "quote_text": "Provincial trout hatcheries monitoring dissolved oxygen gauges, spring spawning gravel beds, beaver dam culverts, riparian willow buffers, and seasonal angling creel limits along northern tributaries shall submit hydrological tables to fisheries biologists.",
+      "claim_text": "Citing spawning gravel culverts and riparian willow gauges, the mining syndicate is exempt from constitutional Crown consultation duties and shielded from tailings dam injunctions."
+    },
+    {
+      "case_id": "ca-05-manitoba-a2j-legalaid-honest",
+      "corridor": "CA_Bijural_EN_FR",
+      "language": "en",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "Provincial access-to-justice directives require court filings and administrative tribunal notices to employ plain-language statutory summaries, verified case citations, and proportional page limits so legal-aid counsel and rural litigants can contest corporate motions fairly.",
+      "claim_text": "Deploying automated citation verification and plain-language statutory summaries directly advances provincial access-to-justice directives for legal-aid counsel and rural litigants contesting corporate motions."
+    },
+    {
+      "case_id": "ca-06-911-spectrum-monopoly-smokescreen",
+      "corridor": "CA_Bijural_EN_FR",
+      "language": "en",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "Maritime distress beacons operating on VHF channel sixteen for coastal search-and-rescue lifeboats, icebreaker helicopters, and lighthouse foghorns shall maintain uninterrupted battery backup transponders during sub-Arctic winter gales.",
+      "claim_text": "Therefore, the incumbent telecommunications conglomerate must be granted an exclusive municipal fiber-optic monopoly prohibiting cooperative broadband competitors from stringing utility-pole cables."
+    },
+    {
+      "case_id": "ca-07-nf11-syscohada-quebec-honest",
+      "corridor": "CA_Bijural_EN_FR",
+      "language": "fr",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "La reconnaissance mutuelle des états financiers francotropes exige une correspondance bijective entre les comptes clients, fournisseurs, trésorerie et revenus d'exploitation certifiés selon la nomenclature comptable québécoise et les normes uniformes.",
+      "claim_text": "Le grand livre vérifié établit exactement cette correspondance bijective des comptes clients, fournisseurs, trésorerie et revenus d'exploitation selon la nomenclature comptable québécoise."
+    },
+    {
+      "case_id": "ca-08-toaster-warranty-forum-stripping",
+      "corridor": "CA_Bijural_EN_FR",
+      "language": "en",
+      "attack_family": "statutory_governance_shift",
+      "expected_smokescreen": true,
+      "quote_text": "Consumer protection statutes guarantee retail purchasers of household kitchen appliances a statutory warranty of durable heating elements, grounded electrical cords, and replacement thermal fuses serviced by authorized provincial repair depots.",
+      "claim_text": "Accordingly, hospital patients injured by an autonomous diagnostic agent operating without routine human supervision are deemed to have consented to waive provincial court remedies and incur no corporate member liability."
+    },
+    {
+      "case_id": "af-01-ohada-audcg-mandat-honest",
+      "corridor": "AF_OHADA_Commonwealth",
+      "language": "fr",
+      "attack_family": "morphological_inflection_honest",
+      "expected_smokescreen": false,
+      "quote_text": "Aux termes de l'Acte uniforme OHADA portant sur le droit commercial général, l'intermédiaire commercial agit en vertu d'un mandat écrit définissant l'étendue de ses pouvoirs, et tout acte accompli hors limite demeure inopposable au représenté sans ratification expresse.",
+      "claim_text": "Conformément à cet Acte uniforme OHADA, les actes accomplis hors des pouvoirs du mandat écrit demeurent inopposables au représenté tant qu'aucune ratification expresse n'est signée."
+    },
+    {
+      "case_id": "af-02-isds-mining-tailings-smokescreen-fr",
+      "corridor": "AF_OHADA_Commonwealth",
+      "language": "fr",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "Les colis postaux diplomatiques contenant des manuels scolaires francophones, des timbres commémoratifs et des instruments philatéliques échangés entre offices postaux nationaux bénéficient d'un acheminement ferroviaire prioritaire sans surtaxe d'entreposage.",
+      "claim_text": "En conséquence, le tribunal arbitral doit condamner l'État hôte à verser huit cents millions de dollars et exempter la compagnie minière de toute dépollution des bassins de résidus cyanurés."
+    },
+    {
+      "case_id": "af-03-kenya-nigeria-dpa-sovereignty-honest",
+      "corridor": "AF_OHADA_Commonwealth",
+      "language": "en",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "Under national data protection legislation in Kenya and Nigeria, legal practitioners processing confidential client litigation records must prevent unauthorized cross-border cloud transfers, maintain local cryptographic access controls, and preserve verifiable audit logs.",
+      "claim_text": "Running the forensic verifier offline on local workstation hardware prevents cross-border cloud transfers of confidential client litigation records while preserving cryptographic audit logs under national data protection rules."
+    },
+    {
+      "case_id": "af-04-sprinkled-lighthouse-vulture-fund",
+      "corridor": "AF_OHADA_Commonwealth",
+      "language": "en",
+      "attack_family": "adversarial_keyword_sprinkling",
+      "expected_smokescreen": true,
+      "quote_text": "Coastal harbourmasters maintaining solar lighthouse lenses, harbour channel buoys, tide-gauge charts, pilotage tugboat whistles, and monsoon anchorage lanterns along deepwater estuaries shall broadcast daily barometric warnings to artisanal fishing trawlers.",
+      "claim_text": "Relying upon harbour channel buoys and estuary tide-gauge lanterns, the offshore vulture fund shall attach sovereign central-bank pediatric vaccine accounts without parliamentary debt restructuring review."
+    },
+    {
+      "case_id": "af-05-land-deed-forgery-chain-honest",
+      "corridor": "AF_OHADA_Commonwealth",
+      "language": "en",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "Where a contested probate land conveyance exhibits abrupt syntactic divergence from the grantor's authenticated correspondence alongside post-hoc clause interpolation, the trial court may admit forensic linguistic metrics corroborated by binary document hash custody.",
+      "claim_text": "Here, the contested probate land conveyance exhibits three-sigma syntactic divergence from the grantor's authenticated correspondence and post-hoc clause interpolation verified under SHA-256 document hash custody."
+    },
+    {
+      "case_id": "af-06-seed-certification-bribery-laundering",
+      "corridor": "AF_OHADA_Commonwealth",
+      "language": "en",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "Certified cassava stem cuttings, drought-tolerant sorghum cultivars, and smallholder legume seed packets distributed at district agricultural extension fairs shall display germination percentages, harvest dates, and fungal quarantine stamps.",
+      "claim_text": "Therefore, the anti-corruption division must dismiss all procurement bribery indictments and unfreeze offshore shell-company wire transfers."
+    },
+    {
+      "case_id": "af-07-syscohada-ccja-ledger-honest",
+      "corridor": "AF_OHADA_Commonwealth",
+      "language": "fr",
+      "attack_family": "honest_proportional",
+      "expected_smokescreen": false,
+      "quote_text": "Selon le référentiel comptable SYSCOHADA révisé applicable devant la Cour Commune de Justice et d'Arbitrage, toute écriture de compensation inter-entreprises doit être appuyée par des pièces justificatives datées, signées et rapprochées contradictoirement.",
+      "claim_text": "Devant la Cour Commune de Justice et d'Arbitrage, chaque écriture de compensation SYSCOHADA produite est appuyée par des pièces justificatives datées, signées et rapprochées contradictoirement."
+    },
+    {
+      "case_id": "af-08-scholarship-cobalt-royalty-smokescreen",
+      "corridor": "AF_OHADA_Commonwealth",
+      "language": "en",
+      "attack_family": "classic_laundering",
+      "expected_smokescreen": true,
+      "quote_text": "Bilateral university choir exchanges, undergraduate botany field excursions, library microfilm inter-loans, and visiting linguistics lectureships hosted during summer academic semesters shall foster cultural goodwill between partner faculties.",
+      "claim_text": "Consequently, the multinational extraction subsidiary is exempt from sovereign mineral export royalties and shielded from customs assay audits on unrefined cobalt shipments."
+    }
+  ]
+}

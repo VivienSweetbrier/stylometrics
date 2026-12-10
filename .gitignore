@@ -1,3 +1,70 @@
+# Original
 data/processed/*.db
 data/raw/*.tsv
 data/raw/*.dat
+
+# Data and databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs
+*.log
+
+# Temp/Scratch files
+scratch_user_prompts.txt
+temp.rda
+temp_head.csv
+temp_inspect.R
+treebank_files.json
+execution.json
+legal_leads.csv
+threat_uploads/
+dummy_legal_doc.txt
+
+# Testing/Cache
+.pytest_cache/
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+
+# SQLite WAL/SHM & generated local reports
+*.db-shm
+*.db-wal
+proposed_intel_sync.json
+TruthVector_Report_*.pdf
+Test_Report.pdf
+
+# Local agent / IDE harness directories
+.agents/
+.claude/
+
+# Private outreach, commercial red-team pitches & Node-0 quarantined local scripts
+docs/salvador_ania_legal_verification_brief.md
+docs/pangram_red_team_pitch.md
+docs/delaware_aic_whitepaper_handoff.md
+src/pangram_spoof.py
+src/pipeline/cobain_forensics.py
+src/pipeline/lead_generator.py
+elcic_phase1_engine.py
+sweetbrier_institutional_failure.py
+magisterium_clanker_payload.json
+research/doctrinal-development/elcic_mno_synod_outreach.json
+research/doctrinal-development/lcms_reunification.json

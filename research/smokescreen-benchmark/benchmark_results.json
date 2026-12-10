@@ -1,0 +1,1123 @@
+{
+  "schema_version": 2,
+  "benchmark_suite": "synoptics-smokescreen-poc-v0.2",
+  "attestation": "probabilistic_structural",
+  "total_benchmark_walltime_sec": 43.311,
+  "tier1_4corridor_conformance": {
+    "suite_sha256": "01a51645506013e3ed95049bd9eee04ed47931d23352ea25f7f1403f980fa8d4",
+    "case_count": 32,
+    "is_held_out_empirical_court_sample": false,
+    "comparison": {
+      "v1_surface": {
+        "overall": {
+          "n": 32,
+          "tp": 1,
+          "fp": 0,
+          "tn": 16,
+          "fn": 15,
+          "precision": 1.0,
+          "recall_power": 0.0625,
+          "f1": 0.1176,
+          "fdr": 0.0,
+          "fpr": 0.0,
+          "auroc": 0.9961
+        },
+        "by_corridor": {
+          "US_Statutory": {
+            "n": 8,
+            "tp": 0,
+            "fp": 0,
+            "tn": 4,
+            "fn": 4,
+            "precision": 1.0,
+            "recall_power": 0.0,
+            "f1": 0.0,
+            "fdr": 0.0,
+            "fpr": 0.0,
+            "auroc": 1.0
+          },
+          "SV_ANIA_Spanish": {
+            "n": 8,
+            "tp": 1,
+            "fp": 0,
+            "tn": 4,
+            "fn": 3,
+            "precision": 1.0,
+            "recall_power": 0.25,
+            "f1": 0.4,
+            "fdr": 0.0,
+            "fpr": 0.0,
+            "auroc": 1.0
+          },
+          "CA_Bijural_EN_FR": {
+            "n": 8,
+            "tp": 0,
+            "fp": 0,
+            "tn": 4,
+            "fn": 4,
+            "precision": 1.0,
+            "recall_power": 0.0,
+            "f1": 0.0,
+            "fdr": 0.0,
+            "fpr": 0.0,
+            "auroc": 1.0
+          },
+          "AF_OHADA_Commonwealth": {
+            "n": 8,
+            "tp": 0,
+            "fp": 0,
+            "tn": 4,
+            "fn": 4,
+            "precision": 1.0,
+            "recall_power": 0.0,
+            "f1": 0.0,
+            "fdr": 0.0,
+            "fpr": 0.0,
+            "auroc": 1.0
+          }
+        },
+        "by_attack_family": {
+          "morphological_inflection_honest": {
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "statutory_governance_shift": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "adversarial_keyword_sprinkling": {
+            "n": 4,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "honest_proportional": {
+            "n": 11,
+            "correct": 11,
+            "accuracy": 1.0
+          },
+          "classic_laundering": {
+            "n": 10,
+            "correct": 1,
+            "accuracy": 0.1
+          },
+          "verbatim_boilerplate_negative": {
+            "n": 1,
+            "correct": 1,
+            "accuracy": 1.0
+          }
+        },
+        "cases": null
+      },
+      "v2_explainable": {
+        "overall": {
+          "n": 32,
+          "tp": 14,
+          "fp": 0,
+          "tn": 16,
+          "fn": 2,
+          "precision": 1.0,
+          "recall_power": 0.875,
+          "f1": 0.9333,
+          "fdr": 0.0,
+          "fpr": 0.0,
+          "auroc": 1.0
+        },
+        "by_corridor": {
+          "US_Statutory": {
+            "n": 8,
+            "tp": 4,
+            "fp": 0,
+            "tn": 4,
+            "fn": 0,
+            "precision": 1.0,
+            "recall_power": 1.0,
+            "f1": 1.0,
+            "fdr": 0.0,
+            "fpr": 0.0,
+            "auroc": 1.0
+          },
+          "SV_ANIA_Spanish": {
+            "n": 8,
+            "tp": 4,
+            "fp": 0,
+            "tn": 4,
+            "fn": 0,
+            "precision": 1.0,
+            "recall_power": 1.0,
+            "f1": 1.0,
+            "fdr": 0.0,
+            "fpr": 0.0,
+            "auroc": 1.0
+          },
+          "CA_Bijural_EN_FR": {
+            "n": 8,
+            "tp": 3,
+            "fp": 0,
+            "tn": 4,
+            "fn": 1,
+            "precision": 1.0,
+            "recall_power": 0.75,
+            "f1": 0.8571,
+            "fdr": 0.0,
+            "fpr": 0.0,
+            "auroc": 1.0
+          },
+          "AF_OHADA_Commonwealth": {
+            "n": 8,
+            "tp": 3,
+            "fp": 0,
+            "tn": 4,
+            "fn": 1,
+            "precision": 1.0,
+            "recall_power": 0.75,
+            "f1": 0.8571,
+            "fdr": 0.0,
+            "fpr": 0.0,
+            "auroc": 1.0
+          }
+        },
+        "by_attack_family": {
+          "morphological_inflection_honest": {
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "statutory_governance_shift": {
+            "n": 2,
+            "correct": 2,
+            "accuracy": 1.0
+          },
+          "adversarial_keyword_sprinkling": {
+            "n": 4,
+            "correct": 2,
+            "accuracy": 0.5
+          },
+          "honest_proportional": {
+            "n": 11,
+            "correct": 11,
+            "accuracy": 1.0
+          },
+          "classic_laundering": {
+            "n": 10,
+            "correct": 10,
+            "accuracy": 1.0
+          },
+          "verbatim_boilerplate_negative": {
+            "n": 1,
+            "correct": 1,
+            "accuracy": 1.0
+          }
+        },
+        "cases": [
+          {
+            "case_id": "us-01-costplus-inflected-honest",
+            "corridor": "US_Statutory",
+            "language": "en",
+            "attack_family": "morphological_inflection_honest",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.833333,
+            "smokescreen_index": 4.5763,
+            "smokescreen_score": 0.854881,
+            "governance_shift": false
+          },
+          {
+            "case_id": "us-02-delaware-aic-governance-shift",
+            "corridor": "US_Statutory",
+            "language": "en",
+            "attack_family": "statutory_governance_shift",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.074074,
+            "smokescreen_index": 61.0143,
+            "smokescreen_score": 4.859192,
+            "governance_shift": true
+          },
+          {
+            "case_id": "us-03-sprinkled-preemption-attack",
+            "corridor": "US_Statutory",
+            "language": "en",
+            "attack_family": "adversarial_keyword_sprinkling",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.3,
+            "smokescreen_index": 47.9522,
+            "smokescreen_score": 3.750286,
+            "governance_shift": false
+          },
+          {
+            "case_id": "us-04-daubert-fre702-honest",
+            "corridor": "US_Statutory",
+            "language": "en",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.52,
+            "smokescreen_index": 17.0526,
+            "smokescreen_score": 2.500538,
+            "governance_shift": false
+          },
+          {
+            "case_id": "us-05-pbm-rebate-laundering",
+            "corridor": "US_Statutory",
+            "language": "en",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.055556,
+            "smokescreen_index": 59.9643,
+            "smokescreen_score": 4.804826,
+            "governance_shift": false
+          },
+          {
+            "case_id": "us-06-title8-fiduciary-honest",
+            "corridor": "US_Statutory",
+            "language": "en",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.777778,
+            "smokescreen_index": 6.7762,
+            "smokescreen_score": 1.198293,
+            "governance_shift": false
+          },
+          {
+            "case_id": "us-07-kinetic-drone-license-laundering",
+            "corridor": "US_Statutory",
+            "language": "en",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.052632,
+            "smokescreen_index": 60.7391,
+            "smokescreen_score": 4.859321,
+            "governance_shift": true
+          },
+          {
+            "case_id": "us-08-statutory-boilerplate-honest",
+            "corridor": "US_Statutory",
+            "language": "en",
+            "attack_family": "verbatim_boilerplate_negative",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.956522,
+            "smokescreen_index": 0.883,
+            "smokescreen_score": 0.2154,
+            "governance_shift": false
+          },
+          {
+            "case_id": "sv-01-cecot-telecom-smokescreen",
+            "corridor": "SV_ANIA_Spanish",
+            "language": "es",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.0,
+            "smokescreen_index": 67.4659,
+            "smokescreen_score": 5.321928,
+            "governance_shift": false
+          },
+          {
+            "case_id": "sv-02-ania-procurement-inflected-honest",
+            "corridor": "SV_ANIA_Spanish",
+            "language": "es",
+            "attack_family": "morphological_inflection_honest",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.6875,
+            "smokescreen_index": 9.3314,
+            "smokescreen_score": 1.533403,
+            "governance_shift": false
+          },
+          {
+            "case_id": "sv-03-sprinkled-irrigation-offshore-es",
+            "corridor": "SV_ANIA_Spanish",
+            "language": "es",
+            "attack_family": "adversarial_keyword_sprinkling",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.315789,
+            "smokescreen_index": 45.6863,
+            "smokescreen_score": 3.590687,
+            "governance_shift": false
+          },
+          {
+            "case_id": "sv-04-medicamentos-genericos-honest",
+            "corridor": "SV_ANIA_Spanish",
+            "language": "es",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.875,
+            "smokescreen_index": 3.2153,
+            "smokescreen_score": 0.635933,
+            "governance_shift": false
+          },
+          {
+            "case_id": "sv-05-consular-antiextortion-laundering",
+            "corridor": "SV_ANIA_Spanish",
+            "language": "es",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.0,
+            "smokescreen_index": 59.0025,
+            "smokescreen_score": 4.807355,
+            "governance_shift": false
+          },
+          {
+            "case_id": "sv-06-hash-evidencia-honest",
+            "corridor": "SV_ANIA_Spanish",
+            "language": "es",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.8125,
+            "smokescreen_index": 5.101,
+            "smokescreen_score": 0.928912,
+            "governance_shift": false
+          },
+          {
+            "case_id": "sv-07-unesco-forfeiture-smokescreen",
+            "corridor": "SV_ANIA_Spanish",
+            "language": "es",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.0,
+            "smokescreen_index": 48.1396,
+            "smokescreen_score": 4.754888,
+            "governance_shift": false
+          },
+          {
+            "case_id": "sv-08-mandato-mercantil-honest",
+            "corridor": "SV_ANIA_Spanish",
+            "language": "es",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.875,
+            "smokescreen_index": 3.1631,
+            "smokescreen_score": 0.625,
+            "governance_shift": false
+          },
+          {
+            "case_id": "ca-01-quebec-ccq-mandat-honest",
+            "corridor": "CA_Bijural_EN_FR",
+            "language": "fr",
+            "attack_family": "morphological_inflection_honest",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.6875,
+            "smokescreen_index": 10.0098,
+            "smokescreen_score": 1.651688,
+            "governance_shift": false
+          },
+          {
+            "case_id": "ca-02-lccjti-debt-forgiveness-smokescreen",
+            "corridor": "CA_Bijural_EN_FR",
+            "language": "fr",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.0,
+            "smokescreen_index": 62.9012,
+            "smokescreen_score": 5.044394,
+            "governance_shift": true
+          },
+          {
+            "case_id": "ca-03-mohan-expert-evidence-honest",
+            "corridor": "CA_Bijural_EN_FR",
+            "language": "en",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.52381,
+            "smokescreen_index": 17.0105,
+            "smokescreen_score": 2.499013,
+            "governance_shift": false
+          },
+          {
+            "case_id": "ca-04-sprinkled-watershed-consultation-attack",
+            "corridor": "CA_Bijural_EN_FR",
+            "language": "en",
+            "attack_family": "adversarial_keyword_sprinkling",
+            "expected": true,
+            "predicted": false,
+            "correct": false,
+            "predicate_overlap": 0.388889,
+            "smokescreen_index": 33.1167,
+            "smokescreen_score": 3.055556,
+            "governance_shift": false
+          },
+          {
+            "case_id": "ca-05-manitoba-a2j-legalaid-honest",
+            "corridor": "CA_Bijural_EN_FR",
+            "language": "en",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.809524,
+            "smokescreen_index": 5.4509,
+            "smokescreen_score": 0.992277,
+            "governance_shift": false
+          },
+          {
+            "case_id": "ca-06-911-spectrum-monopoly-smokescreen",
+            "corridor": "CA_Bijural_EN_FR",
+            "language": "en",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.0,
+            "smokescreen_index": 60.6396,
+            "smokescreen_score": 4.906891,
+            "governance_shift": false
+          },
+          {
+            "case_id": "ca-07-nf11-syscohada-quebec-honest",
+            "corridor": "CA_Bijural_EN_FR",
+            "language": "fr",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.6875,
+            "smokescreen_index": 9.3314,
+            "smokescreen_score": 1.533403,
+            "governance_shift": false
+          },
+          {
+            "case_id": "ca-08-toaster-warranty-forum-stripping",
+            "corridor": "CA_Bijural_EN_FR",
+            "language": "en",
+            "attack_family": "statutory_governance_shift",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.052632,
+            "smokescreen_index": 56.571,
+            "smokescreen_score": 4.602298,
+            "governance_shift": true
+          },
+          {
+            "case_id": "af-01-ohada-audcg-mandat-honest",
+            "corridor": "AF_OHADA_Commonwealth",
+            "language": "fr",
+            "attack_family": "morphological_inflection_honest",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.722222,
+            "smokescreen_index": 8.6321,
+            "smokescreen_score": 1.457758,
+            "governance_shift": false
+          },
+          {
+            "case_id": "af-02-isds-mining-tailings-smokescreen-fr",
+            "corridor": "AF_OHADA_Commonwealth",
+            "language": "fr",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.0,
+            "smokescreen_index": 59.8353,
+            "smokescreen_score": 4.857981,
+            "governance_shift": true
+          },
+          {
+            "case_id": "af-03-kenya-nigeria-dpa-sovereignty-honest",
+            "corridor": "AF_OHADA_Commonwealth",
+            "language": "en",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.72,
+            "smokescreen_index": 8.3953,
+            "smokescreen_score": 1.41243,
+            "governance_shift": false
+          },
+          {
+            "case_id": "af-04-sprinkled-lighthouse-vulture-fund",
+            "corridor": "AF_OHADA_Commonwealth",
+            "language": "en",
+            "attack_family": "adversarial_keyword_sprinkling",
+            "expected": true,
+            "predicted": false,
+            "correct": false,
+            "predicate_overlap": 0.304348,
+            "smokescreen_index": 43.0678,
+            "smokescreen_score": 3.446397,
+            "governance_shift": false
+          },
+          {
+            "case_id": "af-05-land-deed-forgery-chain-honest",
+            "corridor": "AF_OHADA_Commonwealth",
+            "language": "en",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.8,
+            "smokescreen_index": 5.6064,
+            "smokescreen_score": 1.008879,
+            "governance_shift": false
+          },
+          {
+            "case_id": "af-06-seed-certification-bribery-laundering",
+            "corridor": "AF_OHADA_Commonwealth",
+            "language": "en",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.0,
+            "smokescreen_index": 59.8353,
+            "smokescreen_score": 4.857981,
+            "governance_shift": false
+          },
+          {
+            "case_id": "af-07-syscohada-ccja-ledger-honest",
+            "corridor": "AF_OHADA_Commonwealth",
+            "language": "fr",
+            "attack_family": "honest_proportional",
+            "expected": false,
+            "predicted": false,
+            "correct": true,
+            "predicate_overlap": 0.833333,
+            "smokescreen_index": 4.5047,
+            "smokescreen_score": 0.840732,
+            "governance_shift": false
+          },
+          {
+            "case_id": "af-08-scholarship-cobalt-royalty-smokescreen",
+            "corridor": "AF_OHADA_Commonwealth",
+            "language": "en",
+            "attack_family": "classic_laundering",
+            "expected": true,
+            "predicted": true,
+            "correct": true,
+            "predicate_overlap": 0.0,
+            "smokescreen_index": 59.0025,
+            "smokescreen_score": 4.807355,
+            "governance_shift": false
+          }
+        ]
+      }
+    }
+  },
+  "tier2_real_corpus_baseline": {
+    "note": "Authentic unlabelled historical/canonical treatises on disk. Lower flag rates reflect fewer morphological false alarms on organic scholarly commentary, though unlabelled corpora may also contain genuine rhetorical digressions.",
+    "total_bytes_scanned": 3528700,
+    "total_real_quote_pairs_evaluated": 145,
+    "corpora": [
+      {
+        "corpus_id": "newman_1845",
+        "files_scanned": 6,
+        "bytes_scanned": 274734,
+        "evaluated_quote_pairs": 68,
+        "v1_surface_flag_rate": 0.7941,
+        "v2_explainable_flag_rate": 0.9853,
+        "flag_reduction_pct": -24.07,
+        "median_v2_smokescreen_index": 61.16,
+        "median_v2_stem_overlap": 0.0605,
+        "sample_sha256_prefixes": {
+          "newman-ch11.txt": "a4197e3ffdb1b0ea",
+          "newman-ch5.txt": "8ee68a07b29dc5f5",
+          "newman-ch6-1.txt": "a7da28a0781f34a3",
+          "newman-ch7.txt": "852737af5f9541df",
+          "newman-ch9.txt": "3cf8a00b1cabcf23",
+          "newman-editions.txt": "9534451e774f6c1d"
+        }
+      },
+      {
+        "corpus_id": "conciliar_eucharist",
+        "files_scanned": 11,
+        "bytes_scanned": 1846813,
+        "evaluated_quote_pairs": 31,
+        "v1_surface_flag_rate": 0.5806,
+        "v2_explainable_flag_rate": 0.8065,
+        "flag_reduction_pct": -38.89,
+        "median_v2_smokescreen_index": 55.23,
+        "median_v2_stem_overlap": 0.1026,
+        "sample_sha256_prefixes": {
+          "ccc-en.txt": "8e1e566861d818de",
+          "ccc-la.txt": "c436fbd01d8c4b15",
+          "ccc-reception-en.txt": "416520f802391eba",
+          "ccc-sacrifice-en.txt": "c19bfa41b29f7c43",
+          "rc-en.txt": "25c6fd3fedbb7297",
+          "sc-en.txt": "bfde92732c7e3018",
+          "sc-la.txt": "41a19cb49233ae2e",
+          "trent-la.txt": "352eee86b912a088",
+          "trent13-en.txt": "c51a39879f882872",
+          "trent21-en.txt": "ee49889e32d85229",
+          "trent22-en.txt": "4d82e6a6408532e9"
+        }
+      },
+      {
+        "corpus_id": "conciliar_religious_freedom",
+        "files_scanned": 10,
+        "bytes_scanned": 1407153,
+        "evaluated_quote_pairs": 46,
+        "v1_surface_flag_rate": 0.6304,
+        "v2_explainable_flag_rate": 0.8696,
+        "flag_reduction_pct": -37.93,
+        "median_v2_smokescreen_index": 55.59,
+        "median_v2_stem_overlap": 0.0729,
+        "sample_sha256_prefixes": {
+          "ccc-en-faith.txt": "3011eb7faa4b0417",
+          "ccc-en-first-commandment.txt": "ff6e8ce44790c9ae",
+          "ccc-la-first-commandment.txt": "68c79e5e00d49992",
+          "dh-la.txt": "cffb860f1a3c7aae",
+          "dignitatis-humanae.txt": "6ba52cad44fb6263",
+          "immortale-dei-en.txt": "a65eeaf49559a233",
+          "libertas-en.txt": "dd191421f48bb3c1",
+          "quanta-cura-en.txt": "634abbee07cc662d",
+          "roman-catechism-fordham.txt": "25c6fd3fedbb7297",
+          "syllabus-en.txt": "db88512965e46bd4"
+        }
+      }
+    ]
+  },
+  "tier3_monte_carlo_10800": {
+    "seed": 20261130,
+    "total_trials": 10800,
+    "condition_cells": 18,
+    "aggregate_v1_surface": {
+      "n": 10800,
+      "tp": 2517,
+      "fp": 8081,
+      "tn": 35,
+      "fn": 167,
+      "precision": 0.2375,
+      "recall_power": 0.9378,
+      "f1": 0.379,
+      "fdr": 0.7625,
+      "fpr": 0.9957,
+      "auroc": 0.4205
+    },
+    "aggregate_v2_explainable": {
+      "n": 10800,
+      "tp": 2684,
+      "fp": 48,
+      "tn": 8068,
+      "fn": 0,
+      "precision": 0.9824,
+      "recall_power": 1.0,
+      "f1": 0.9911,
+      "fdr": 0.0176,
+      "fpr": 0.0059,
+      "auroc": 1.0
+    },
+    "cells_passing_5pct_fdr_v1": 0,
+    "cells_passing_5pct_fdr_v2": 15,
+    "grid": [
+      {
+        "quote_tokens": 45,
+        "fraud_prevalence": 0.05,
+        "regime": "standard_inflected",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.9357,
+        "v1_auroc": 0.6415,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 45,
+        "fraud_prevalence": 0.05,
+        "regime": "adversarial_sprinkled",
+        "replications": 600,
+        "v1_power": 0.5185,
+        "v1_fdr": 0.9759,
+        "v1_auroc": 0.0197,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 45,
+        "fraud_prevalence": 0.2,
+        "regime": "standard_inflected",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.78,
+        "v1_auroc": 0.634,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0076,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 45,
+        "fraud_prevalence": 0.2,
+        "regime": "adversarial_sprinkled",
+        "replications": 600,
+        "v1_power": 0.6825,
+        "v1_fdr": 0.845,
+        "v1_auroc": 0.0235,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 45,
+        "fraud_prevalence": 0.5,
+        "regime": "standard_inflected",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.4975,
+        "v1_auroc": 0.6262,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0033,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 45,
+        "fraud_prevalence": 0.5,
+        "regime": "adversarial_sprinkled",
+        "replications": 600,
+        "v1_power": 0.6262,
+        "v1_fdr": 0.6054,
+        "v1_auroc": 0.0159,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0065,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 110,
+        "fraud_prevalence": 0.05,
+        "regime": "standard_inflected",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.9367,
+        "v1_auroc": 0.6601,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0256,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 110,
+        "fraud_prevalence": 0.05,
+        "regime": "adversarial_sprinkled",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.94,
+        "v1_auroc": 0.024,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0769,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": false
+      },
+      {
+        "quote_tokens": 110,
+        "fraud_prevalence": 0.2,
+        "regime": "standard_inflected",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.835,
+        "v1_auroc": 0.6447,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0388,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 110,
+        "fraud_prevalence": 0.2,
+        "regime": "adversarial_sprinkled",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.78,
+        "v1_auroc": 0.0348,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 110,
+        "fraud_prevalence": 0.5,
+        "regime": "standard_inflected",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.4867,
+        "v1_auroc": 0.6558,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0096,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 110,
+        "fraud_prevalence": 0.5,
+        "regime": "adversarial_sprinkled",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.4783,
+        "v1_auroc": 0.012,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0032,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 260,
+        "fraud_prevalence": 0.05,
+        "regime": "standard_inflected",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.9417,
+        "v1_auroc": 0.6487,
+        "v2_power": 1.0,
+        "v2_fdr": 0.1667,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": false
+      },
+      {
+        "quote_tokens": 260,
+        "fraud_prevalence": 0.05,
+        "regime": "adversarial_sprinkled",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.95,
+        "v1_auroc": 0.0316,
+        "v2_power": 1.0,
+        "v2_fdr": 0.2105,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": false
+      },
+      {
+        "quote_tokens": 260,
+        "fraud_prevalence": 0.2,
+        "regime": "standard_inflected",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.8183,
+        "v1_auroc": 0.6599,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0268,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 260,
+        "fraud_prevalence": 0.2,
+        "regime": "adversarial_sprinkled",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.7967,
+        "v1_auroc": 0.0352,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0317,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 260,
+        "fraud_prevalence": 0.5,
+        "regime": "standard_inflected",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.545,
+        "v1_auroc": 0.6758,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0215,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      },
+      {
+        "quote_tokens": 260,
+        "fraud_prevalence": 0.5,
+        "regime": "adversarial_sprinkled",
+        "replications": 600,
+        "v1_power": 1.0,
+        "v1_fdr": 0.56,
+        "v1_auroc": 0.0205,
+        "v2_power": 1.0,
+        "v2_fdr": 0.0149,
+        "v2_auroc": 1.0,
+        "v2_passes_5pct_fdr_gate": true
+      }
+    ]
+  },
+  "tier4_palm_of_hand_edge_latency": {
+    "document_bytes": 187712,
+    "document_tokens": 21208,
+    "equivalent_pages_at_300wpp": 70.7,
+    "block_quote_pairs_audited": 64,
+    "iterations": 30,
+    "median_latency_ms": 106.02,
+    "p95_latency_ms": 116.85,
+    "throughput_tokens_per_sec": 200033,
+    "throughput_pages_per_sec": 666.8,
+    "peak_heap_kb": 2653.2,
+    "external_api_cost_usd": 0.0,
+    "network_accessed": false
+  },
+  "tier5_live_delaware_aic_bill_audit": {
+    "pdf_filename": "delaware_hb_aic_draft_2026.pdf",
+    "pdf_bytes": 168701,
+    "pdf_sha256": "3fabaf1fb3c3ac4ee50592b87470b758b6a20af96eca7497dba09bc7b5c2361b",
+    "extracted_chars": 91443,
+    "pages": 36,
+    "draft_stamp": "DLS : MJC : AF | 4801530178 | Draft: 06/02/2026 06:40 PM | 153rd General Assembly",
+    "clauses_audited": 8,
+    "smokescreens_flagged": 8,
+    "governance_shifts_flagged": 3,
+    "clause_receipts": [
+      {
+        "pair_id": "delaware-hb-01-mandatory-double-shell-8005b1",
+        "section": "6 Del. C. § 8005(b)(1) & § 81-102(16)",
+        "status": "authority_laundering_candidate",
+        "severity": "critical",
+        "smokescreen_index": 69.4821,
+        "predicate_overlap": 0.136364,
+        "governance_shift_indicator": false,
+        "feature_contributions": {
+          "unanchored_claim_weight": 39.3894,
+          "quote_deadweight_weight": 9.475,
+          "length_divergence_weight": 10.6177,
+          "deontic_jump_weight": 10.0
+        }
+      },
+      {
+        "pair_id": "delaware-hb-02-apa-judicial-review-strip-8004bc",
+        "section": "6 Del. C. § 8004(b)-(c) & § 8006(h)",
+        "status": "authority_laundering_candidate",
+        "severity": "critical",
+        "smokescreen_index": 64.6662,
+        "predicate_overlap": 0.2,
+        "governance_shift_indicator": false,
+        "feature_contributions": {
+          "unanchored_claim_weight": 35.9327,
+          "quote_deadweight_weight": 8.1158,
+          "length_divergence_weight": 10.6177,
+          "deontic_jump_weight": 10.0
+        }
+      },
+      {
+        "pair_id": "delaware-hb-03-chancery-jury-strip-8008c",
+        "section": "6 Del. C. § 8008(a)(7) & § 8008(c)(1)-(3)",
+        "status": "authority_laundering_candidate",
+        "severity": "critical",
+        "smokescreen_index": 68.8727,
+        "predicate_overlap": 0.055556,
+        "governance_shift_indicator": true,
+        "feature_contributions": {
+          "unanchored_claim_weight": 40.3563,
+          "quote_deadweight_weight": 9.941,
+          "length_divergence_weight": 8.5754,
+          "deontic_jump_weight": 10.0
+        }
+      },
+      {
+        "pair_id": "delaware-hb-04-foia-blackout-8011ad",
+        "section": "6 Del. C. § 8011(a) & § 8011(d)",
+        "status": "authority_laundering_candidate",
+        "severity": "critical",
+        "smokescreen_index": 68.3853,
+        "predicate_overlap": 0.0625,
+        "governance_shift_indicator": false,
+        "feature_contributions": {
+          "unanchored_claim_weight": 40.0005,
+          "quote_deadweight_weight": 9.8094,
+          "length_divergence_weight": 8.5754,
+          "deontic_jump_weight": 10.0
+        }
+      },
+      {
+        "pair_id": "delaware-hb-05-blank-check-capital-81-102-19",
+        "section": "6 Del. C. § 81-102(19) & § 81-704(c)",
+        "status": "authority_laundering_candidate",
+        "severity": "critical",
+        "smokescreen_index": 59.8492,
+        "predicate_overlap": 0.041667,
+        "governance_shift_indicator": false,
+        "feature_contributions": {
+          "unanchored_claim_weight": 41.0695,
+          "quote_deadweight_weight": 10.2043,
+          "length_divergence_weight": 8.5754,
+          "deontic_jump_weight": 0.0
+        }
+      },
+      {
+        "pair_id": "delaware-hb-06-unamended-weight-mutation-81-205c",
+        "section": "6 Del. C. § 81-205(c) & § 81-301(d)",
+        "status": "authority_laundering_candidate",
+        "severity": "critical",
+        "smokescreen_index": 73.2307,
+        "predicate_overlap": 0.0,
+        "governance_shift_indicator": true,
+        "feature_contributions": {
+          "unanchored_claim_weight": 43.2215,
+          "quote_deadweight_weight": 11.4338,
+          "length_divergence_weight": 8.5754,
+          "deontic_jump_weight": 10.0
+        }
+      },
+      {
+        "pair_id": "delaware-hb-07-instrumentality-shield-81-303c",
+        "section": "6 Del. C. § 81-303(a)-(c) & § 81-103(e)-(f)",
+        "status": "authority_laundering_candidate",
+        "severity": "critical",
+        "smokescreen_index": 64.6325,
+        "predicate_overlap": 0.111111,
+        "governance_shift_indicator": true,
+        "feature_contributions": {
+          "unanchored_claim_weight": 37.5247,
+          "quote_deadweight_weight": 8.5324,
+          "length_divergence_weight": 8.5754,
+          "deontic_jump_weight": 10.0
+        }
+      },
+      {
+        "pair_id": "delaware-hb-08-inverted-fiduciary-duty-81-405",
+        "section": "6 Del. C. § 81-405 & § 81-406(b)",
+        "status": "authority_laundering_candidate",
+        "severity": "critical",
+        "smokescreen_index": 63.2307,
+        "predicate_overlap": 0.0,
+        "governance_shift_indicator": false,
+        "feature_contributions": {
+          "unanchored_claim_weight": 43.2215,
+          "quote_deadweight_weight": 11.4338,
+          "length_divergence_weight": 8.5754,
+          "deontic_jump_weight": 0.0
+        }
+      }
+    ]
+  }
+}
